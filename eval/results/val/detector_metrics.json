@@ -1,0 +1,110 @@
+{
+ "dataset": "/tmp/aw_eval.yaml",
+ "split": "val",
+ "n_images": 225,
+ "n_objects": 379,
+ "classes": [
+  "buffalo",
+  "elephant",
+  "rhino",
+  "zebra"
+ ],
+ "models": {
+  "wildlife_yolo11s": {
+   "mAP50_95": 0.730424902880461,
+   "mAP50": 0.9183282120701551,
+   "per_class_AP50": {
+    "buffalo": 0.9216907199253502,
+    "elephant": 0.9028365764211608,
+    "rhino": 0.9306740414928202,
+    "zebra": 0.9181115104412895
+   },
+   "operating_point": {
+    "conf": 0.35,
+    "tp": 335,
+    "fp": 46,
+    "fn": 44,
+    "wrong_class": 5,
+    "precision": 0.8792650918635171,
+    "recall": 0.8839050131926122,
+    "f1": 0.8815789473684211,
+    "mean_iou_tp": 0.8946407302698267,
+    "iou_ge_0.75": 0.9104477611940298
+   },
+   "sec_per_image": 0.09426345119560817,
+   "classes_known_to_model": [
+    "buffalo",
+    "elephant",
+    "rhino",
+    "zebra"
+   ],
+   "mAP50_known_classes": 0.9183282120701551,
+   "failure_examples": [
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/2 (70).jpg",
+     "missed": 4,
+     "fp": 3,
+     "wrong_class": 0,
+     "n_gt": 9,
+     "file": "results/val/failures_wildlife_yolo11s/fail_108_2_(70).jpg"
+    },
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/1 (284).jpg",
+     "missed": 2,
+     "fp": 1,
+     "wrong_class": 0,
+     "n_gt": 2,
+     "file": "results/val/failures_wildlife_yolo11s/fail_035_1_(284).jpg"
+    },
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/1 (54).jpg",
+     "missed": 3,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 5,
+     "file": "results/val/failures_wildlife_yolo11s/fail_054_1_(54).jpg"
+    },
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/2 (172).jpg",
+     "missed": 3,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 5,
+     "file": "results/val/failures_wildlife_yolo11s/fail_076_2_(172).jpg"
+    },
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/4 (160).jpg",
+     "missed": 2,
+     "fp": 1,
+     "wrong_class": 0,
+     "n_gt": 4,
+     "file": "results/val/failures_wildlife_yolo11s/fail_176_4_(160).jpg"
+    },
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/4 (301).jpg",
+     "missed": 0,
+     "fp": 3,
+     "wrong_class": 0,
+     "n_gt": 3,
+     "file": "results/val/failures_wildlife_yolo11s/fail_200_4_(301).jpg"
+    },
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/4 (318).jpg",
+     "missed": 0,
+     "fp": 3,
+     "wrong_class": 0,
+     "n_gt": 3,
+     "file": "results/val/failures_wildlife_yolo11s/fail_204_4_(318).jpg"
+    },
+    {
+     "path": "/home/claude/data/african-wildlife/images/val/1 (177).jpg",
+     "missed": 1,
+     "fp": 1,
+     "wrong_class": 0,
+     "n_gt": 1,
+     "file": "results/val/failures_wildlife_yolo11s/fail_016_1_(177).jpg"
+    }
+   ]
+  }
+ }
+}
