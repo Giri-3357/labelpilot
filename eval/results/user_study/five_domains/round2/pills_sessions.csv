@@ -1,0 +1,7 @@
+id,image_id,filename,mode,duration_s,n_actions,n_created,n_edited,n_deleted,n_accepted,n_suggestions,n_final,created_at
+14,46,Frame_24.jpg,manual,195.22,56,20,0,2,0,0,18,2026-11-29 15:54:18
+15,47,Frame_28.jpg,assisted,4.66,1,0,0,0,17,17,17,2026-11-29 15:54:25
+16,47,Frame_28.jpg,assisted,2.93,0,0,0,0,0,0,17,2026-11-29 15:54:30
+17,48,Frame_40.jpg,assisted,4.52,1,0,0,0,16,16,16,2026-11-29 15:54:35
+18,49,Frame_48.jpg,assisted,4.75,1,0,0,0,16,16,16,2026-11-29 15:54:40
+19,50,Frame_64.jpg,assisted,3.56,1,0,0,0,16,16,16,2026-11-29 15:54:44
