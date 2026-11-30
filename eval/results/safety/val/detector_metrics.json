@@ -1,0 +1,113 @@
+{
+ "dataset": "/home/claude/data/construction-safety/data.yaml",
+ "split": "val",
+ "n_images": 100,
+ "n_objects": 617,
+ "classes": [
+  "person",
+  "helmet",
+  "no_helmet",
+  "vest",
+  "no_vest"
+ ],
+ "models": {
+  "safety_yolo11s": {
+   "mAP50_95": 0.5841839790011282,
+   "mAP50": 0.7593116900288909,
+   "per_class_AP50": {
+    "person": 0.9609657338948018,
+    "helmet": 0.7884217432087859,
+    "no_helmet": 0.483421363188095,
+    "vest": 0.8843121875874285,
+    "no_vest": 0.6794374222653431
+   },
+   "operating_point": {
+    "conf": 0.4,
+    "tp": 480,
+    "fp": 24,
+    "fn": 137,
+    "wrong_class": 11,
+    "precision": 0.9523809523809523,
+    "recall": 0.7779578606158833,
+    "f1": 0.856378233719893,
+    "mean_iou_tp": 0.895987003589475,
+    "iou_ge_0.75": 0.9125
+   },
+   "sec_per_image": 0.10168113200001244,
+   "classes_known_to_model": [
+    "helmet",
+    "no_helmet",
+    "no_vest",
+    "person",
+    "vest"
+   ],
+   "mAP50_known_classes": 0.7593116900288909,
+   "failure_examples": [
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-4c8b02d254dd8190897f4ce0e54ef9f7.jpg",
+     "missed": 23,
+     "fp": 2,
+     "wrong_class": 0,
+     "n_gt": 37,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_009_source-4c8b02d254dd8190897f4ce0e54ef9f7.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-eabef86b2cecf0e9ffe06787e0298a38.jpg",
+     "missed": 17,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 24,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_024_source-eabef86b2cecf0e9ffe06787e0298a38.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-8ead761447ba33e51dc962d76ef2e676.jpg",
+     "missed": 14,
+     "fp": 0,
+     "wrong_class": 1,
+     "n_gt": 17,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_018_source-8ead761447ba33e51dc962d76ef2e676.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-47de682b0dee4fa2a0733219b8dbc82c.jpg",
+     "missed": 13,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 21,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_008_source-47de682b0dee4fa2a0733219b8dbc82c.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-473c9faf0e4f5803ad615ecc681b2a2e.jpg",
+     "missed": 5,
+     "fp": 2,
+     "wrong_class": 5,
+     "n_gt": 24,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_007_source-473c9faf0e4f5803ad615ecc681b2a2e.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-28a15e2e2f0104870fb4af6a72f66494.jpg",
+     "missed": 6,
+     "fp": 1,
+     "wrong_class": 2,
+     "n_gt": 15,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_002_source-28a15e2e2f0104870fb4af6a72f66494.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-52fd8c6b1a98a15b0556e6f521ab06d7.jpg",
+     "missed": 7,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 9,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_010_source-52fd8c6b1a98a15b0556e6f521ab06d7.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/val/source-5c361e6066b88791969bc09aab02b080.jpg",
+     "missed": 7,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 9,
+     "file": "results/safety/val/failures_safety_yolo11s/fail_013_source-5c361e6066b88791969bc09aab02b080.jpg"
+    }
+   ]
+  }
+ }
+}
