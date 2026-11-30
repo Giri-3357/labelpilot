@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LabelPilot – AI-assisted annotation</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 16 16%22%3E%3Crect x=%221%22 y=%221%22 width=%2214%22 height=%2214%22 rx=%223%22 fill=%22%232f6bff%22/%3E%3Crect x=%224%22 y=%224%22 width=%228%22 height=%228%22 fill=%22none%22 stroke=%22white%22 stroke-width=%221.5%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="#/" class="brand"><span class="logo">◪</span> LabelPilot</a>
+  <nav id="crumbs"></nav>
+  <span id="health" class="pill">connecting…</span>
+</header>
+
+<!-- ============ PROJECTS ============ -->
+<main id="view-projects" class="view">
+  <section class="card">
+    <h2>New project</h2>
+    <form id="new-project" class="row">
+      <input name="name" placeholder="Project name (e.g. Pharmacy shelf, Wildlife survey, Invoices)" required>
+      <input name="classes" placeholder="Your labels, comma separated (e.g. pill, capsule  ·  signature, stamp  ·  car, bicycle)" class="grow">
+      <button class="primary">Create</button>
+    </form>
+    <p class="hint">Any image domain, any labels. The AI adapts in three steps: <b>①&nbsp;zero-shot</b> – the open-vocabulary model reads your label names and suggests boxes and outlines right away; <b>②&nbsp;learns from your labels</b> – every image you mark “done” becomes a visual example, so suggestions improve after the first image; <b>③&nbsp;train</b> – after a few images, “Train model on my labels” builds a model just for this project. Smart click / smart box (SAM) works on any object from the start.</p>
+  </section>
+  <section class="card">
+    <h2>Projects</h2>
+    <div id="project-list" class="grid"></div>
+  </section>
+</main>
+
+<!-- ============ PROJECT ============ -->
+<main id="view-project" class="view hidden">
+  <section class="card">
+    <div class="row between">
+      <h2 id="p-title">Project</h2>
+      <div class="row">
+        <button id="btn-settings">Settings</button>
+        <button id="btn-delete-project" class="danger">Delete</button>
+      </div>
+    </div>
+    <div id="p-classes" class="chips"></div>
+    <div class="row wrap gap">
+      <label class="upload primary">⬆ Upload images<input type="file" id="upload" multiple accept="image/*" hidden></label>
+      <button id="btn-autolabel" title="Pre-label every new image with the detector">✨ Auto-label new images</button>
+      <button id="btn-train" title="Fine-tune a detector on the images you marked done (runs in the background)">🧠 Train model on my labels</button>
+      <select id="exp-format">
+        <option value="coco">COCO JSON</option><option value="yolo">YOLO (boxes)</option>
+        <option value="yolo-seg">YOLO (segmentation)</option><option value="voc">Pascal VOC</option>
+      </select>
+      <label class="chk"><input type="checkbox" id="exp-done"> only “done”</label>
+      <button id="btn-export">⬇ Export ZIP</button>
+      <select id="sort"><option value="id">Sort: upload order</option><option value="status">Sort: unfinished first</option><option value="uncertainty">Sort: most uncertain first (active learning)</option></select>
+    </div>
+    <div id="drop" class="drop">Drop images here</div>
+    <div id="upload-progress" class="hint"></div>
+    <div id="train-status" class="hint"></div>
+  </section>
+  <section class="card">
+    <div class="row between"><h3>Dashboard</h3><span class="hint" id="dash-note"></span></div>
+    <div id="kpis" class="kpis"></div>
+    <div class="charts">
+      <div class="chart"><h4>Seconds per object</h4><p class="hint">Manual vs AI-assisted (lower is better)</p><div id="ch-speed"></div></div>
+      <div class="chart"><h4>Where the labels come from</h4><p class="hint">Who made each annotation</p><div id="ch-source"></div></div>
+      <div class="chart"><h4>Objects per class</h4><p class="hint">Class balance of the dataset</p><div id="ch-class"></div></div>
+      <div class="chart wide"><h4>Time per object, image by image</h4><p class="hint">In labelling order · dashed line = mode average</p><div id="ch-timeline"></div></div>
+    </div>
+    <details class="more"><summary>All numbers</summary><div id="stats" class="stats"></div></details>
+  </section>
+  <section class="card">
+    <h3>Images</h3>
+    <div id="image-grid" class="thumbs"></div>
+  </section>
+</main>
+
+<!-- ============ ANNOTATOR ============ -->
+<main id="view-annotate" class="view hidden annot">
+  <aside class="tools">
+    <button data-tool="select" title="Select / move / resize (V)">⇱<small>V</small></button>
+    <button data-tool="box" title="Draw box (B)">▭<small>B</small></button>
+    <button data-tool="polygon" title="Draw polygon – click points, Enter/double-click closes (P)">⬠<small>P</small></button>
+    <hr>
+    <button data-tool="sam" class="ai" title="Smart click (SAM): click object, Shift/right-click = exclude, Enter = accept (S)">✦<small>S</small></button>
+    <button data-tool="sambox" class="ai" title="Smart box: drag a rough box, SAM snaps to the object (R)">⧉<small>R</small></button>
+    <hr>
+    <button id="btn-zoomfit" title="Fit to screen (F)">⤢<small>F</small></button>
+    <button id="btn-undo" title="Undo (Ctrl+Z)">↶</button>
+    <button id="btn-redo" title="Redo (Ctrl+Y)">↷</button>
+  </aside>
+
+  <section class="stage">
+    <div class="stagebar">
+      <button id="btn-prev" title="Previous image (A / ←)">◀</button>
+      <span id="img-name" class="mono"></span>
+      <button id="btn-next" title="Next image (D / →)">▶</button>
+      <span class="sep"></span>
+      <div class="seg" id="mode-toggle" title="Measurement mode: Manual disables all AI help so the time comparison is fair">
+        <button data-mode="manual">Manual</button><button data-mode="assisted" class="on">AI-assisted</button>
+      </div>
+      <span class="sep"></span>
+      <button id="btn-detect" class="ai" title="Run detector (Space)">✨ Detect <small>Space</small></button>
+      <label class="chk" title="Run the detector automatically when an unlabelled image opens"><input type="checkbox" id="auto-detect" checked> auto</label>
+      <select id="model-select" title="Detection model"></select>
+      <label class="chk" title="Open-vocabulary model: use the boxes of images you marked done as visual examples (learns new classes without training)"><input type="checkbox" id="use-examples" checked> learn from my labels</label>
+      <label class="chk" title="Confidence threshold for suggestions">conf <input type="range" id="conf" min="0.05" max="0.9" step="0.05" value="0.4"><span id="conf-v">0.40</span></label>
+      <label class="chk" title="Test-time augmentation: slower, usually slightly more accurate"><input type="checkbox" id="tta"> TTA</label>
+      <label class="chk" title="Convert SAM output into a box instead of polygon"><input type="checkbox" id="sam-as-box"> SAM→box</label>
+      <span class="grow"></span>
+      <span id="timer" class="mono pill">0.0 s</span>
+      <button id="btn-save" title="Save (Ctrl+S)">💾 Save</button>
+      <button id="btn-done" class="primary" title="Save, mark done and go to next (Enter when nothing pending)">✔ Done &amp; next</button>
+    </div>
+    <div id="canvas-wrap"><canvas id="canvas"></canvas><div id="busy" class="busy hidden">model running…</div></div>
+    <div id="statusbar" class="statusbar"></div>
+  </section>
+
+  <aside class="side">
+    <h4>Classes <small>1–9</small></h4>
+    <div id="class-list" class="classlist"></div>
+    <form id="add-class" class="row"><input placeholder="+ add class" class="grow"></form>
+
+    <div id="sugg-panel" class="hidden">
+      <h4>AI suggestions <small id="sugg-count"></small></h4>
+      <div class="row gap">
+        <button id="btn-accept-all" class="primary small" title="Accept all (Ctrl+Enter)">Accept all</button>
+        <button id="btn-reject-all" class="small" title="Reject all (Esc)">Reject all</button>
+        <label class="chk small"><input type="checkbox" id="hide-unmapped" checked> hide unknown classes</label>
+      </div>
+      <div id="sugg-list" class="annlist"></div>
+    </div>
+
+    <h4>Annotations <small id="ann-count"></small></h4>
+    <div id="ann-list" class="annlist"></div>
+    <details class="help"><summary>Shortcuts</summary>
+      <p><b>V</b> select · <b>B</b> box · <b>P</b> polygon · <b>S</b> smart click · <b>R</b> smart box<br>
+      <b>Space</b> detect · click a dashed suggestion to accept it · <b>Ctrl+Enter</b> accept all · <b>Esc</b> cancel / reject all<br>
+      <b>1–9</b> set class of selected / next object · <b>Del</b> delete selected · <b>Ctrl+Z / Ctrl+Y</b> undo / redo<br>
+      <b>Wheel</b> zoom · <b>Middle-drag</b> or <b>Alt+drag</b> pan · <b>F</b> fit · <b>A/D</b> prev/next · <b>Ctrl+S</b> save</p>
+    </details>
+  </aside>
+</main>
+
+<dialog id="settings-dlg">
+  <form method="dialog" id="settings-form">
+    <h3>Project settings</h3>
+    <label>Name<input name="name"></label>
+    <label>Classes (comma separated)<input name="classes"></label>
+    <label>Label map / extra prompts (model label or description → project class, JSON)<textarea name="label_map" rows="4" placeholder='{"cow": "buffalo", "bare head": "no_helmet"}'></textarea></label>
+    <p class="hint">For closed-set models this renames model classes. For the open-vocabulary model every key is an additional text prompt, e.g. a clearer description of a class.</p>
+    <div class="row between"><button value="cancel">Cancel</button><button value="ok" class="primary">Save</button></div>
+  </form>
+</dialog>
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>
