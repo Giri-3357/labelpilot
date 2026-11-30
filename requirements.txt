@@ -1,0 +1,16 @@
+# --- app
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.9
+ultralytics>=8.4.0      # YOLO11, YOLOE-26 (open vocabulary), SAM/MobileSAM (AGPL-3.0)
+pyyaml>=6.0
+clip @ git+https://github.com/ultralytics/CLIP.git   # tokenizer used by YOLOE's text encoder
+# --- evaluation
+pycocotools>=2.0.7
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
+requests>=2.31
