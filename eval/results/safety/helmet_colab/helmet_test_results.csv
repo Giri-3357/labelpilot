@@ -1,0 +1,4 @@
+model,AP50 helmet,AP50 no_helmet,AP50-95 helmet,AP50-95 no_helmet,mean AP50
+"S5 current 5-class (700 imgs, 512 px)",0.818,0.614,0.628,0.384,0.716
+"H0 helmet-only (700 imgs, 640 px)",0.881,0.712,0.708,0.428,0.796
+"H1 helmet-only (700 + 3000 imgs, 640 px)",0.863,0.671,0.669,0.416,0.767

@@ -1,0 +1,7 @@
+{
+ "extra_images": 3000,
+ "source": "Hugging Face keremberke/hard-hat-detection",
+ "epochs": 40,
+ "imgsz": 640,
+ "seed": 0
+}
