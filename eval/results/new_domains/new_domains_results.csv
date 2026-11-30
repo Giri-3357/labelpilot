@@ -1,0 +1,4 @@
+domain,weights,train_images,val_images,test_images,test_objects,mAP50,mAP50_95,precision,recall,max_epochs
+pills,pills_yolo11s.pt,78,14,23,399,0.9957,0.7823,0.977,0.990,120
+signature,signature_yolo11s.pt,122,21,35,35,1.0000,0.9408,0.998,1.000,120
+tumor,tumor_yolo11s.pt,845,149,121,123,0.9920,0.7379,0.964,0.976,80
