@@ -1,0 +1,132 @@
+{
+ "session1": {
+  "manual": {
+   "images": 29,
+   "objects": 35,
+   "s_per_obj": 44.12,
+   "median_s_per_obj": 40.75,
+   "act_per_obj": 3.52
+  },
+  "assisted": {
+   "images": 20,
+   "objects": 31,
+   "s_per_obj": 6.07,
+   "median_s_per_obj": 5.77,
+   "act_per_obj": 0.78
+  },
+  "saving_pct": 86.2,
+  "mwu_U": 563,
+  "p": "<0.001"
+ },
+ "session2": {
+  "assisted": {
+   "images": 20,
+   "objects": 36,
+   "time_s": 660.6800000000001,
+   "s_per_obj": 18.352222222222224,
+   "median_s_per_obj": 19.176666666666666,
+   "median_s_per_img": 21.88,
+   "act_per_obj": 2.0833333333333335,
+   "created": 7,
+   "edited": 18,
+   "deleted": 0,
+   "accepted_unchanged": 11,
+   "suggestions": 31
+  },
+  "manual": {
+   "images": 20,
+   "objects": 24,
+   "time_s": 759.8200000000002,
+   "s_per_obj": 31.659166666666675,
+   "median_s_per_obj": 31.605,
+   "median_s_per_img": 32.685,
+   "act_per_obj": 4.583333333333333,
+   "created": 25,
+   "edited": 0,
+   "deleted": 2,
+   "accepted_unchanged": 0,
+   "suggestions": 4
+  },
+  "saving_pct": 42.03188474463251,
+  "mwu_U": 358.0,
+  "p": 1.2609958906944783e-06,
+  "assisted_incl_review_s_per_obj": 18.794473684210526,
+  "saving_incl_review_pct": 40.63497033230864
+ },
+ "blocks": [
+  {
+   "block": 1,
+   "mode": "manual",
+   "t": 220.1,
+   "o": 7,
+   "s_per_obj": 31.442857142857143
+  },
+  {
+   "block": 2,
+   "mode": "assisted",
+   "t": 297.76,
+   "o": 16,
+   "s_per_obj": 18.61
+  },
+  {
+   "block": 3,
+   "mode": "manual",
+   "t": 188.14,
+   "o": 5,
+   "s_per_obj": 37.628
+  },
+  {
+   "block": 4,
+   "mode": "assisted",
+   "t": 68.99,
+   "o": 5,
+   "s_per_obj": 13.797999999999998
+  },
+  {
+   "block": 5,
+   "mode": "manual",
+   "t": 171.74,
+   "o": 5,
+   "s_per_obj": 34.348
+  },
+  {
+   "block": 6,
+   "mode": "assisted",
+   "t": 143.95999999999998,
+   "o": 7,
+   "s_per_obj": 20.565714285714282
+  },
+  {
+   "block": 7,
+   "mode": "manual",
+   "t": 179.84,
+   "o": 7,
+   "s_per_obj": 25.69142857142857
+  },
+  {
+   "block": 8,
+   "mode": "assisted",
+   "t": 149.97,
+   "o": 8,
+   "s_per_obj": 18.74625
+  }
+ ],
+ "label_quality": {
+  "manual": {
+   "gt": 23,
+   "correct": 23,
+   "wrong": 0,
+   "missed": 0,
+   "extra": 1,
+   "mean_iou": 0.9323560382779165
+  },
+  "assisted": {
+   "gt": 33,
+   "correct": 33,
+   "wrong": 0,
+   "missed": 0,
+   "extra": 5,
+   "mean_iou": 0.9070056457415676
+  }
+ }
+}

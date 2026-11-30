@@ -1,8 +1,8 @@
-# LabelPilot: a general-purpose, AI-assisted image annotation platform
+﻿# LabelPilot: a general-purpose, AI-assisted image annotation platform
 
 *AI Vision – SRH Hochschule Heidelberg – Winter 2026/27*
 
-*Author: Giridhar Nalla Reddy · Repository: https://github.com/Giri-3357/labelpilot-AI-VISION · Demo video: Moodle*
+*Author: Giridhar Nalla Reddy · Repository: https://github.com/Giri-3357/labelpilot · Demo video: Moodle*
 
 ---
 
