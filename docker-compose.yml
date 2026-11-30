@@ -1,0 +1,16 @@
+services:
+  labelpilot:
+    build: .
+    image: labelpilot:latest
+    container_name: labelpilot
+    ports:
+      - "8000:8000"
+    environment:
+      - DEFAULT_DET_MODEL=${DEFAULT_DET_MODEL:-yolo11m.pt}   # e.g. wildlife_yolo11s.pt
+      - SAM_MODEL=${SAM_MODEL:-mobile_sam.pt}
+      - OPEN_VOCAB_MODEL=${OPEN_VOCAB_MODEL:-yoloe-26s-seg.pt}  # open-vocabulary model for new classes
+      - DEVICE=${DEVICE:-cpu}                                # cuda:0 with a GPU build
+    volumes:
+      - ./data:/app/data          # SQLite DB, uploaded images, datasets
+      - ./weights:/app/weights    # model weights (downloaded on first start)
+    restart: unless-stopped
