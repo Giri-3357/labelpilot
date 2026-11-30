@@ -1,0 +1,7 @@
+id,image_id,filename,mode,duration_s,n_actions,n_created,n_edited,n_deleted,n_accepted,n_suggestions,n_final,created_at
+76,94,ultralytics-ppe-nov2026-675.jpg,manual,114.83,18,4,0,1,0,3,3,2026-11-28 12:45:43
+77,95,ultralytics-ppe-nov2026-696.jpg,manual,154.2,30,7,0,1,0,0,6,2026-11-28 12:48:17
+78,96,ultralytics-ppe-nov2026-697.jpg,manual,219.5,40,10,0,1,0,0,9,2026-11-28 12:51:57
+79,97,ultralytics-ppe-nov2026-698.jpg,assisted,7.96,1,0,0,0,6,6,6,2026-11-28 12:52:13
+80,98,ultralytics-ppe-nov2026-699.jpg,assisted,5.93,1,0,0,0,6,6,6,2026-11-28 12:52:19
+81,99,ultralytics-ppe-nov2026-700.jpg,assisted,7.19,1,0,0,0,6,6,6,2026-11-28 12:52:26
