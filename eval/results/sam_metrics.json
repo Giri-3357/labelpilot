@@ -1,0 +1,3115 @@
+{
+ "summary": {
+  "n_objects": 375,
+  "n_images": 227,
+  "jitter": 0.15,
+  "smart_click": {
+   "mean_iou": 0.7525005814289802,
+   "median_iou": 0.8310194925460745,
+   "share_iou_ge_0.5": 0.84,
+   "share_iou_ge_0.75": 0.6373333333333333
+  },
+  "sloppy_box_without_sam": {
+   "mean_iou": 0.7609908667156065,
+   "share_iou_ge_0.75": 0.5493333333333333
+  },
+  "smart_box_with_sam": {
+   "mean_iou": 0.8472902172246624,
+   "share_iou_ge_0.75": 0.8506666666666667
+  },
+  "per_class": {
+   "buffalo": {
+    "n": 66,
+    "click_iou": 0.7670758388093237,
+    "sam_box_iou": 0.8444083912925978
+   },
+   "elephant": {
+    "n": 99,
+    "click_iou": 0.7625573593045619,
+    "sam_box_iou": 0.847841021657056
+   },
+   "rhino": {
+    "n": 75,
+    "click_iou": 0.863768404817306,
+    "sam_box_iou": 0.8826649461745333
+   },
+   "zebra": {
+    "n": 135,
+    "click_iou": 0.6761844721629825,
+    "sam_box_iou": 0.8286425594577659
+   }
+  },
+  "timing_s": {
+   "embedding_per_image": 1.4855499372290863,
+   "decoder_per_prompt": 0.11344968185066803
+  },
+  "worst_click_cases": [
+   {
+    "image": "2 (227).jpg",
+    "class": "elephant",
+    "rel_size": 0.06642517115700002,
+    "click_iou": 0.0,
+    "sloppy_box_iou": 0.8153311175781417,
+    "sam_box_iou": 0.8365748015196529
+   },
+   {
+    "image": "2 (306).jpg",
+    "class": "elephant",
+    "rel_size": 0.668429794848,
+    "click_iou": 0.0,
+    "sloppy_box_iou": 0.7911529799010094,
+    "sam_box_iou": 0.684214397426752
+   },
+   {
+    "image": "2 (214).jpg",
+    "class": "elephant",
+    "rel_size": 0.9535213852139999,
+    "click_iou": 0.005708719079669804,
+    "sloppy_box_iou": 0.7898505347161463,
+    "sam_box_iou": 0.8209582616407499
+   },
+   {
+    "image": "2 (333).jpg",
+    "class": "elephant",
+    "rel_size": 0.31038511102199995,
+    "click_iou": 0.01069236210806764,
+    "sloppy_box_iou": 0.8241096902905916,
+    "sam_box_iou": 0.9408259097937609
+   },
+   {
+    "image": "1 (373).jpg",
+    "class": "buffalo",
+    "rel_size": 0.232746745608,
+    "click_iou": 0.013110552963214532,
+    "sloppy_box_iou": 0.7132063692112284,
+    "sam_box_iou": 0.887578656912852
+   },
+   {
+    "image": "2 (144).jpg",
+    "class": "elephant",
+    "rel_size": 0.48698789375,
+    "click_iou": 0.024570938144640286,
+    "sloppy_box_iou": 0.7113970203662716,
+    "sam_box_iou": 0.7325172397884868
+   },
+   {
+    "image": "4 (138).jpg",
+    "class": "zebra",
+    "rel_size": 0.5957937120000001,
+    "click_iou": 0.030211799214154844,
+    "sloppy_box_iou": 0.7338030955139913,
+    "sam_box_iou": 0.7687389018996035
+   },
+   {
+    "image": "1 (365).jpg",
+    "class": "buffalo",
+    "rel_size": 0.264361808784,
+    "click_iou": 0.033742346651575446,
+    "sloppy_box_iou": 0.7362657067321245,
+    "sam_box_iou": 0.9426305618444915
+   }
+  ]
+ },
+ "records": [
+  {
+   "image": "1 (103).jpg",
+   "class": "buffalo",
+   "rel_size": 0.7233597359999999,
+   "click_iou": 0.5903010338413418,
+   "sloppy_box_iou": 0.664412251113405,
+   "sam_box_iou": 0.7068866400566888
+  },
+  {
+   "image": "1 (121).jpg",
+   "class": "buffalo",
+   "rel_size": 0.26832575673799997,
+   "click_iou": 0.749178256118246,
+   "sloppy_box_iou": 0.7265440645464727,
+   "sam_box_iou": 0.7764050681125775
+  },
+  {
+   "image": "1 (128).jpg",
+   "class": "buffalo",
+   "rel_size": 0.5861489300000001,
+   "click_iou": 0.8213252541788636,
+   "sloppy_box_iou": 0.6654538285750962,
+   "sam_box_iou": 0.8390115363440385
+  },
+  {
+   "image": "1 (130).jpg",
+   "class": "buffalo",
+   "rel_size": 0.6276304118320001,
+   "click_iou": 0.9942787837355099,
+   "sloppy_box_iou": 0.6734115999109169,
+   "sam_box_iou": 0.8919274073327074
+  },
+  {
+   "image": "1 (131).jpg",
+   "class": "buffalo",
+   "rel_size": 0.52934,
+   "click_iou": 0.951368193234471,
+   "sloppy_box_iou": 0.8013509616840008,
+   "sam_box_iou": 0.8860240850497861
+  },
+  {
+   "image": "1 (137).jpg",
+   "class": "buffalo",
+   "rel_size": 0.39270033000000004,
+   "click_iou": 0.5797811136117036,
+   "sloppy_box_iou": 0.8557559615940425,
+   "sam_box_iou": 0.9107854580595285
+  },
+  {
+   "image": "1 (144).jpg",
+   "class": "buffalo",
+   "rel_size": 0.47180330371300006,
+   "click_iou": 0.9774126011398839,
+   "sloppy_box_iou": 0.7157192660900706,
+   "sam_box_iou": 0.9774126011398839
+  },
+  {
+   "image": "1 (154).jpg",
+   "class": "buffalo",
+   "rel_size": 0.5778377967520001,
+   "click_iou": 0.4524208066528856,
+   "sloppy_box_iou": 0.8702434116609195,
+   "sam_box_iou": 0.9169491345159787
+  },
+  {
+   "image": "1 (168).jpg",
+   "class": "buffalo",
+   "rel_size": 0.390477625,
+   "click_iou": 0.7372758064750905,
+   "sloppy_box_iou": 0.7950297327532797,
+   "sam_box_iou": 0.7447609834238262
+  },
+  {
+   "image": "1 (171).jpg",
+   "class": "buffalo",
+   "rel_size": 0.566383090752,
+   "click_iou": 0.9313615426046733,
+   "sloppy_box_iou": 0.8123612888157007,
+   "sam_box_iou": 0.9149656265831831
+  },
+  {
+   "image": "1 (178).jpg",
+   "class": "buffalo",
+   "rel_size": 0.695264010488,
+   "click_iou": 0.9638725815108667,
+   "sloppy_box_iou": 0.8614248920824138,
+   "sam_box_iou": 0.967922466307131
+  },
+  {
+   "image": "1 (179).jpg",
+   "class": "buffalo",
+   "rel_size": 0.5087076749999999,
+   "click_iou": 0.9544773079643419,
+   "sloppy_box_iou": 0.762002084746492,
+   "sam_box_iou": 0.7760776885369266
+  },
+  {
+   "image": "1 (18).jpg",
+   "class": "buffalo",
+   "rel_size": 0.6141819300000001,
+   "click_iou": 0.9397670627497483,
+   "sloppy_box_iou": 0.7005529395985439,
+   "sam_box_iou": 0.9148888146307207
+  },
+  {
+   "image": "1 (183).jpg",
+   "class": "buffalo",
+   "rel_size": 0.2191585175,
+   "click_iou": 0.8310194925460745,
+   "sloppy_box_iou": 0.6750744513659571,
+   "sam_box_iou": 0.724874861411672
+  },
+  {
+   "image": "1 (183).jpg",
+   "class": "buffalo",
+   "rel_size": 0.2257290025,
+   "click_iou": 0.8671902938125996,
+   "sloppy_box_iou": 0.7057783577237428,
+   "sam_box_iou": 0.8590130843583854
+  },
+  {
+   "image": "1 (192).jpg",
+   "class": "buffalo",
+   "rel_size": 0.16316995198800002,
+   "click_iou": 0.9236444450801891,
+   "sloppy_box_iou": 0.7746629073979842,
+   "sam_box_iou": 0.9204576181108767
+  },
+  {
+   "image": "1 (192).jpg",
+   "class": "buffalo",
+   "rel_size": 0.20189275506799997,
+   "click_iou": 0.4427112673847693,
+   "sloppy_box_iou": 0.7276009743340988,
+   "sam_box_iou": 0.9029133641039699
+  },
+  {
+   "image": "1 (192).jpg",
+   "class": "buffalo",
+   "rel_size": 0.24962440726199997,
+   "click_iou": 0.5694580035749541,
+   "sloppy_box_iou": 0.7433730233819542,
+   "sam_box_iou": 0.947272539001796
+  },
+  {
+   "image": "1 (196).jpg",
+   "class": "buffalo",
+   "rel_size": 0.21252947318400003,
+   "click_iou": 0.7958285161366491,
+   "sloppy_box_iou": 0.8286963595474456,
+   "sam_box_iou": 0.8970430069914139
+  },
+  {
+   "image": "1 (196).jpg",
+   "class": "buffalo",
+   "rel_size": 0.068124204206,
+   "click_iou": 0.29594259186563454,
+   "sloppy_box_iou": 0.7270104011932087,
+   "sam_box_iou": 0.7584725892800347
+  },
+  {
+   "image": "1 (198).jpg",
+   "class": "buffalo",
+   "rel_size": 0.48352573192299997,
+   "click_iou": 0.9506515102165967,
+   "sloppy_box_iou": 0.8469826710832322,
+   "sam_box_iou": 0.9506515102165967
+  },
+  {
+   "image": "1 (199).jpg",
+   "class": "buffalo",
+   "rel_size": 0.6139125,
+   "click_iou": 0.8612585014218264,
+   "sloppy_box_iou": 0.8586535624254618,
+   "sam_box_iou": 0.93096476403573
+  },
+  {
+   "image": "1 (201).jpg",
+   "class": "buffalo",
+   "rel_size": 0.225640707572,
+   "click_iou": 0.9381749998508871,
+   "sloppy_box_iou": 0.6644538391998365,
+   "sam_box_iou": 0.9424785548960747
+  },
+  {
+   "image": "1 (201).jpg",
+   "class": "buffalo",
+   "rel_size": 0.40260715477199993,
+   "click_iou": 0.688294608820557,
+   "sloppy_box_iou": 0.6969180044826062,
+   "sam_box_iou": 0.50449659770151
+  },
+  {
+   "image": "1 (207).jpg",
+   "class": "buffalo",
+   "rel_size": 0.23098643931600002,
+   "click_iou": 0.8388389259578721,
+   "sloppy_box_iou": 0.6556032208495063,
+   "sam_box_iou": 0.8953898647864927
+  },
+  {
+   "image": "1 (219).jpg",
+   "class": "buffalo",
+   "rel_size": 0.5637671875,
+   "click_iou": 0.8697673146975378,
+   "sloppy_box_iou": 0.7580897435747578,
+   "sam_box_iou": 0.9007450652130785
+  },
+  {
+   "image": "1 (221).jpg",
+   "class": "buffalo",
+   "rel_size": 0.77977969356,
+   "click_iou": 0.9553146623111557,
+   "sloppy_box_iou": 0.9005000941202778,
+   "sam_box_iou": 0.9668055239614135
+  },
+  {
+   "image": "1 (222).jpg",
+   "class": "buffalo",
+   "rel_size": 0.280644239907,
+   "click_iou": 0.7741906628294475,
+   "sloppy_box_iou": 0.6945727052898992,
+   "sam_box_iou": 0.7595365774597435
+  },
+  {
+   "image": "1 (222).jpg",
+   "class": "buffalo",
+   "rel_size": 0.31344387060800005,
+   "click_iou": 0.6492815454001807,
+   "sloppy_box_iou": 0.7606858477861265,
+   "sam_box_iou": 0.8932388684580382
+  },
+  {
+   "image": "1 (225).jpg",
+   "class": "buffalo",
+   "rel_size": 0.391421966364,
+   "click_iou": 0.9700189233285578,
+   "sloppy_box_iou": 0.6234498095207869,
+   "sam_box_iou": 0.86219581534844
+  },
+  {
+   "image": "1 (231).jpg",
+   "class": "buffalo",
+   "rel_size": 0.509519717652,
+   "click_iou": 0.907822380285573,
+   "sloppy_box_iou": 0.8308905939773615,
+   "sam_box_iou": 0.9409716638684726
+  },
+  {
+   "image": "1 (243).jpg",
+   "class": "buffalo",
+   "rel_size": 0.8399170293920001,
+   "click_iou": 0.9307642047075262,
+   "sloppy_box_iou": 0.7820777732717273,
+   "sam_box_iou": 0.8434609831025149
+  },
+  {
+   "image": "1 (247).jpg",
+   "class": "buffalo",
+   "rel_size": 0.43834220958600006,
+   "click_iou": 0.9504525207417773,
+   "sloppy_box_iou": 0.8135118478248019,
+   "sam_box_iou": 0.9504525207417773
+  },
+  {
+   "image": "1 (257).jpg",
+   "class": "buffalo",
+   "rel_size": 0.7580234375,
+   "click_iou": 0.8075762928711968,
+   "sloppy_box_iou": 0.8062631026425342,
+   "sam_box_iou": 0.8522872597674016
+  },
+  {
+   "image": "1 (289).jpg",
+   "class": "buffalo",
+   "rel_size": 0.9591894000000001,
+   "click_iou": 0.946458033845101,
+   "sloppy_box_iou": 0.8196416589740575,
+   "sam_box_iou": 0.8125538924133913
+  },
+  {
+   "image": "1 (292).jpg",
+   "class": "buffalo",
+   "rel_size": 0.311558259375,
+   "click_iou": 0.7742136169049031,
+   "sloppy_box_iou": 0.7811640113152007,
+   "sam_box_iou": 0.7894919199052459
+  },
+  {
+   "image": "1 (292).jpg",
+   "class": "buffalo",
+   "rel_size": 0.14366546250000004,
+   "click_iou": 0.3291974516703741,
+   "sloppy_box_iou": 0.6812702205573414,
+   "sam_box_iou": 0.7792031968181532
+  },
+  {
+   "image": "1 (30).jpg",
+   "class": "buffalo",
+   "rel_size": 0.677003829908,
+   "click_iou": 0.953330243003025,
+   "sloppy_box_iou": 0.7183637576764641,
+   "sam_box_iou": 0.7676044736656069
+  },
+  {
+   "image": "1 (308).jpg",
+   "class": "buffalo",
+   "rel_size": 0.5682322345439998,
+   "click_iou": 0.9582933609433443,
+   "sloppy_box_iou": 0.8175065320979134,
+   "sam_box_iou": 0.9189237443591062
+  },
+  {
+   "image": "1 (317).jpg",
+   "class": "buffalo",
+   "rel_size": 0.20272809375000003,
+   "click_iou": 0.9738775161427318,
+   "sloppy_box_iou": 0.6246886980482852,
+   "sam_box_iou": 0.9513352402928826
+  },
+  {
+   "image": "1 (34).jpg",
+   "class": "buffalo",
+   "rel_size": 0.318645675,
+   "click_iou": 0.9354913660063885,
+   "sloppy_box_iou": 0.8270356261353373,
+   "sam_box_iou": 0.9354913660063885
+  },
+  {
+   "image": "1 (35).jpg",
+   "class": "buffalo",
+   "rel_size": 0.84376634511,
+   "click_iou": 0.944017255488481,
+   "sloppy_box_iou": 0.8236750197775662,
+   "sam_box_iou": 0.8638977098197169
+  },
+  {
+   "image": "1 (356).jpg",
+   "class": "buffalo",
+   "rel_size": 0.5940994779559999,
+   "click_iou": 0.8468693524098474,
+   "sloppy_box_iou": 0.8327719579324174,
+   "sam_box_iou": 0.9252012196773802
+  },
+  {
+   "image": "1 (365).jpg",
+   "class": "buffalo",
+   "rel_size": 0.264361808784,
+   "click_iou": 0.033742346651575446,
+   "sloppy_box_iou": 0.7362657067321245,
+   "sam_box_iou": 0.9426305618444915
+  },
+  {
+   "image": "1 (372).jpg",
+   "class": "buffalo",
+   "rel_size": 0.223707825,
+   "click_iou": 0.9213066893167461,
+   "sloppy_box_iou": 0.6880424104868539,
+   "sam_box_iou": 0.9213066893167461
+  },
+  {
+   "image": "1 (373).jpg",
+   "class": "buffalo",
+   "rel_size": 0.232746745608,
+   "click_iou": 0.013110552963214532,
+   "sloppy_box_iou": 0.7132063692112284,
+   "sam_box_iou": 0.887578656912852
+  },
+  {
+   "image": "1 (373).jpg",
+   "class": "buffalo",
+   "rel_size": 0.156727638936,
+   "click_iou": 0.5370981930108043,
+   "sloppy_box_iou": 0.7525524479453052,
+   "sam_box_iou": 0.8690940568520243
+  },
+  {
+   "image": "1 (373).jpg",
+   "class": "buffalo",
+   "rel_size": 0.216575581968,
+   "click_iou": 0.09768709989940236,
+   "sloppy_box_iou": 0.8629130260240837,
+   "sam_box_iou": 0.7551964261453797
+  },
+  {
+   "image": "1 (373).jpg",
+   "class": "buffalo",
+   "rel_size": 0.14294167829399998,
+   "click_iou": 0.289747992420765,
+   "sloppy_box_iou": 0.7584379321605524,
+   "sam_box_iou": 0.6836936373601273
+  },
+  {
+   "image": "1 (376).jpg",
+   "class": "buffalo",
+   "rel_size": 0.14188119484800002,
+   "click_iou": 0.8266240035778143,
+   "sloppy_box_iou": 0.7049393192999487,
+   "sam_box_iou": 0.9364287972144906
+  },
+  {
+   "image": "1 (376).jpg",
+   "class": "buffalo",
+   "rel_size": 0.097392276478,
+   "click_iou": 0.5889920247161637,
+   "sloppy_box_iou": 0.7572095537815586,
+   "sam_box_iou": 0.7710673633716634
+  },
+  {
+   "image": "1 (376).jpg",
+   "class": "buffalo",
+   "rel_size": 0.039077426647,
+   "click_iou": 0.6461448463109066,
+   "sloppy_box_iou": 0.7355858679355323,
+   "sam_box_iou": 0.6363547728819535
+  },
+  {
+   "image": "1 (376).jpg",
+   "class": "buffalo",
+   "rel_size": 0.029191420566000003,
+   "click_iou": 0.4577823134018781,
+   "sloppy_box_iou": 0.8066954718956048,
+   "sam_box_iou": 0.6572799216410876
+  },
+  {
+   "image": "1 (376).jpg",
+   "class": "buffalo",
+   "rel_size": 0.020056941216000004,
+   "click_iou": 0.4220259217129324,
+   "sloppy_box_iou": 0.7059773462424017,
+   "sam_box_iou": 0.635043061539864
+  },
+  {
+   "image": "1 (41).jpg",
+   "class": "buffalo",
+   "rel_size": 0.761899424088,
+   "click_iou": 0.861410739102558,
+   "sloppy_box_iou": 0.8644734911283064,
+   "sam_box_iou": 0.8905511551957164
+  },
+  {
+   "image": "1 (47).jpg",
+   "class": "buffalo",
+   "rel_size": 0.2309862,
+   "click_iou": 0.9767252162683868,
+   "sloppy_box_iou": 0.6009136342518114,
+   "sam_box_iou": 0.734961767958786
+  },
+  {
+   "image": "1 (53).jpg",
+   "class": "buffalo",
+   "rel_size": 0.7422451250000001,
+   "click_iou": 0.9863846929123286,
+   "sloppy_box_iou": 0.7629224476202989,
+   "sam_box_iou": 0.873862367449718
+  },
+  {
+   "image": "1 (55).jpg",
+   "class": "buffalo",
+   "rel_size": 0.7666668000000001,
+   "click_iou": 0.9207387920189024,
+   "sloppy_box_iou": 0.8905225324875226,
+   "sam_box_iou": 0.9241616128070768
+  },
+  {
+   "image": "1 (66).jpg",
+   "class": "buffalo",
+   "rel_size": 0.15154921222999998,
+   "click_iou": 0.794978695625836,
+   "sloppy_box_iou": 0.783290185525017,
+   "sam_box_iou": 0.7749438476222005
+  },
+  {
+   "image": "1 (66).jpg",
+   "class": "buffalo",
+   "rel_size": 0.12588705929799998,
+   "click_iou": 0.819899115868111,
+   "sloppy_box_iou": 0.7283563454511184,
+   "sam_box_iou": 0.8261098084003268
+  },
+  {
+   "image": "1 (74).jpg",
+   "class": "buffalo",
+   "rel_size": 0.31369600000000003,
+   "click_iou": 0.9509571198004056,
+   "sloppy_box_iou": 0.7911005758960181,
+   "sam_box_iou": 0.9396308616518395
+  },
+  {
+   "image": "1 (74).jpg",
+   "class": "buffalo",
+   "rel_size": 0.2903331,
+   "click_iou": 0.8514401544825896,
+   "sloppy_box_iou": 0.8098363302887318,
+   "sam_box_iou": 0.885442172221174
+  },
+  {
+   "image": "1 (74).jpg",
+   "class": "buffalo",
+   "rel_size": 0.153067425,
+   "click_iou": 0.6332407837497149,
+   "sloppy_box_iou": 0.7358309708005243,
+   "sam_box_iou": 0.8024137425479883
+  },
+  {
+   "image": "1 (76).jpg",
+   "class": "buffalo",
+   "rel_size": 0.5786667600000001,
+   "click_iou": 0.9664616976777086,
+   "sloppy_box_iou": 0.7562932033141433,
+   "sam_box_iou": 0.7547361813917576
+  },
+  {
+   "image": "1 (83).jpg",
+   "class": "buffalo",
+   "rel_size": 0.654244106852,
+   "click_iou": 0.9856064391719098,
+   "sloppy_box_iou": 0.7513527734640927,
+   "sam_box_iou": 0.8698465668909062
+  },
+  {
+   "image": "1 (94).jpg",
+   "class": "buffalo",
+   "rel_size": 0.855158137731,
+   "click_iou": 0.9221297266813272,
+   "sloppy_box_iou": 0.7720927798388163,
+   "sam_box_iou": 0.5871768902269988
+  },
+  {
+   "image": "2 (100).jpg",
+   "class": "elephant",
+   "rel_size": 0.5676532054560001,
+   "click_iou": 0.6864800968979725,
+   "sloppy_box_iou": 0.8700556835669121,
+   "sam_box_iou": 0.7966999438740798
+  },
+  {
+   "image": "2 (100).jpg",
+   "class": "elephant",
+   "rel_size": 0.33579548437499995,
+   "click_iou": 0.6966979282899799,
+   "sloppy_box_iou": 0.8339902672344968,
+   "sam_box_iou": 0.8861431810284839
+  },
+  {
+   "image": "2 (113).jpg",
+   "class": "elephant",
+   "rel_size": 0.12401829493299997,
+   "click_iou": 0.5489203068278078,
+   "sloppy_box_iou": 0.687173071575486,
+   "sam_box_iou": 0.7688327091021383
+  },
+  {
+   "image": "2 (113).jpg",
+   "class": "elephant",
+   "rel_size": 0.084279965625,
+   "click_iou": 0.5755444126969175,
+   "sloppy_box_iou": 0.6817162745046446,
+   "sam_box_iou": 0.8030852270189546
+  },
+  {
+   "image": "2 (114).jpg",
+   "class": "elephant",
+   "rel_size": 0.356250178125,
+   "click_iou": 0.40630645899379825,
+   "sloppy_box_iou": 0.8655063134752722,
+   "sam_box_iou": 0.9325730449563735
+  },
+  {
+   "image": "2 (115).jpg",
+   "class": "elephant",
+   "rel_size": 0.4265625,
+   "click_iou": 0.9605769230769231,
+   "sloppy_box_iou": 0.73029424657033,
+   "sam_box_iou": 0.885576923076923
+  },
+  {
+   "image": "2 (119).jpg",
+   "class": "elephant",
+   "rel_size": 0.49588835,
+   "click_iou": 0.7778596813888717,
+   "sloppy_box_iou": 0.7399045057551814,
+   "sam_box_iou": 0.8671111381600518
+  },
+  {
+   "image": "2 (120).jpg",
+   "class": "elephant",
+   "rel_size": 0.40292665647000003,
+   "click_iou": 0.8423661948221521,
+   "sloppy_box_iou": 0.950275169182763,
+   "sam_box_iou": 0.9809190755046923
+  },
+  {
+   "image": "2 (120).jpg",
+   "class": "elephant",
+   "rel_size": 0.4050981375,
+   "click_iou": 0.9307935016000829,
+   "sloppy_box_iou": 0.8257466047610105,
+   "sam_box_iou": 0.8335294921739429
+  },
+  {
+   "image": "2 (122).jpg",
+   "class": "elephant",
+   "rel_size": 0.45650423749999997,
+   "click_iou": 0.56355133313111,
+   "sloppy_box_iou": 0.6918378091025986,
+   "sam_box_iou": 0.734700475169923
+  },
+  {
+   "image": "2 (123).jpg",
+   "class": "elephant",
+   "rel_size": 0.600625,
+   "click_iou": 0.9119264594586747,
+   "sloppy_box_iou": 0.8020144093266504,
+   "sam_box_iou": 0.9593305584460631
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.009283878125,
+   "click_iou": 0.7384272668917657,
+   "sloppy_box_iou": 0.7040163573786763,
+   "sam_box_iou": 0.7247526878752516
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.016292383854000003,
+   "click_iou": 0.8938977325157339,
+   "sloppy_box_iou": 0.7885431216319775,
+   "sam_box_iou": 0.922620041714061
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.019173209375,
+   "click_iou": 0.9124192170419672,
+   "sloppy_box_iou": 0.7319246173134297,
+   "sam_box_iou": 0.9124192170419672
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.0222462,
+   "click_iou": 0.8665454661919787,
+   "sloppy_box_iou": 0.7738323646780181,
+   "sam_box_iou": 0.8527907762524235
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.0169921875,
+   "click_iou": 0.7462315839033457,
+   "sloppy_box_iou": 0.7756792025244512,
+   "sam_box_iou": 0.7365517804046701
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.028320163020999996,
+   "click_iou": 0.530462569978627,
+   "sloppy_box_iou": 0.746671162663151,
+   "sam_box_iou": 0.739655957049511
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.00480470625,
+   "click_iou": 0.9231718221873816,
+   "sloppy_box_iou": 0.727435177917759,
+   "sam_box_iou": 0.900655392345875
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.00976565625,
+   "click_iou": 0.8303306762751694,
+   "sloppy_box_iou": 0.8042465224549546,
+   "sam_box_iou": 0.8459972928086632
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.0041991875,
+   "click_iou": 0.7511098752980877,
+   "sloppy_box_iou": 0.7884755876002546,
+   "sam_box_iou": 0.7720642733948712
+  },
+  {
+   "image": "2 (130).jpg",
+   "class": "elephant",
+   "rel_size": 0.003300774479,
+   "click_iou": 0.8252623567316034,
+   "sloppy_box_iou": 0.7854610179032324,
+   "sam_box_iou": 0.8252623567316034
+  },
+  {
+   "image": "2 (138).jpg",
+   "class": "elephant",
+   "rel_size": 0.117044178125,
+   "click_iou": 0.9464074689532963,
+   "sloppy_box_iou": 0.6685501101179306,
+   "sam_box_iou": 0.9071372186914005
+  },
+  {
+   "image": "2 (144).jpg",
+   "class": "elephant",
+   "rel_size": 0.41548618125000003,
+   "click_iou": 0.9596972630380515,
+   "sloppy_box_iou": 0.7645435775341616,
+   "sam_box_iou": 0.7723622209563078
+  },
+  {
+   "image": "2 (144).jpg",
+   "class": "elephant",
+   "rel_size": 0.48698789375,
+   "click_iou": 0.024570938144640286,
+   "sloppy_box_iou": 0.7113970203662716,
+   "sam_box_iou": 0.7325172397884868
+  },
+  {
+   "image": "2 (152).jpg",
+   "class": "elephant",
+   "rel_size": 0.21836171875,
+   "click_iou": 0.8904337318467715,
+   "sloppy_box_iou": 0.8080054070770615,
+   "sam_box_iou": 0.7933336330371503
+  },
+  {
+   "image": "2 (152).jpg",
+   "class": "elephant",
+   "rel_size": 0.13369561875,
+   "click_iou": 0.6415923648531937,
+   "sloppy_box_iou": 0.6954156278628761,
+   "sam_box_iou": 0.8022071777527988
+  },
+  {
+   "image": "2 (152).jpg",
+   "class": "elephant",
+   "rel_size": 0.15574525,
+   "click_iou": 0.7623024206726202,
+   "sloppy_box_iou": 0.7426118249929571,
+   "sam_box_iou": 0.8330304007727044
+  },
+  {
+   "image": "2 (154).jpg",
+   "class": "elephant",
+   "rel_size": 0.09964349031599999,
+   "click_iou": 0.8064464883988482,
+   "sloppy_box_iou": 0.7774326792515117,
+   "sam_box_iou": 0.8340173085150483
+  },
+  {
+   "image": "2 (154).jpg",
+   "class": "elephant",
+   "rel_size": 0.036263699999999996,
+   "click_iou": 0.5348880591461278,
+   "sloppy_box_iou": 0.8300978587358974,
+   "sam_box_iou": 0.7834308179330592
+  },
+  {
+   "image": "2 (169).jpg",
+   "class": "elephant",
+   "rel_size": 0.3179465125,
+   "click_iou": 0.6290790417793902,
+   "sloppy_box_iou": 0.6605921970489435,
+   "sam_box_iou": 0.8968333861784545
+  },
+  {
+   "image": "2 (175).jpg",
+   "class": "elephant",
+   "rel_size": 0.359543475,
+   "click_iou": 0.9405121476750508,
+   "sloppy_box_iou": 0.7699022369093828,
+   "sam_box_iou": 0.8044289116256291
+  },
+  {
+   "image": "2 (175).jpg",
+   "class": "elephant",
+   "rel_size": 0.085955765625,
+   "click_iou": 0.6992036857729527,
+   "sloppy_box_iou": 0.7897834079794174,
+   "sam_box_iou": 0.7151167763296985
+  },
+  {
+   "image": "2 (182).jpg",
+   "class": "elephant",
+   "rel_size": 0.385647108,
+   "click_iou": 0.9750717836198011,
+   "sloppy_box_iou": 0.6834637653852426,
+   "sam_box_iou": 0.7939799679020866
+  },
+  {
+   "image": "2 (197).jpg",
+   "class": "elephant",
+   "rel_size": 0.683137395285,
+   "click_iou": 0.9567454001480468,
+   "sloppy_box_iou": 0.8293437019433532,
+   "sam_box_iou": 0.9597730739073789
+  },
+  {
+   "image": "2 (208).jpg",
+   "class": "elephant",
+   "rel_size": 0.58265625,
+   "click_iou": 0.9476401179941003,
+   "sloppy_box_iou": 0.5970474288500904,
+   "sam_box_iou": 0.6114798426745329
+  },
+  {
+   "image": "2 (214).jpg",
+   "class": "elephant",
+   "rel_size": 0.9535213852139999,
+   "click_iou": 0.005708719079669804,
+   "sloppy_box_iou": 0.7898505347161463,
+   "sam_box_iou": 0.8209582616407499
+  },
+  {
+   "image": "2 (226).jpg",
+   "class": "elephant",
+   "rel_size": 0.188280463218,
+   "click_iou": 0.9670651134759987,
+   "sloppy_box_iou": 0.7437249877026203,
+   "sam_box_iou": 0.9670651134759987
+  },
+  {
+   "image": "2 (227).jpg",
+   "class": "elephant",
+   "rel_size": 0.10169644852199998,
+   "click_iou": 0.8595548010222583,
+   "sloppy_box_iou": 0.673156704852513,
+   "sam_box_iou": 0.7787286282297823
+  },
+  {
+   "image": "2 (227).jpg",
+   "class": "elephant",
+   "rel_size": 0.013619120608000001,
+   "click_iou": 0.153417950885137,
+   "sloppy_box_iou": 0.7455001462413713,
+   "sam_box_iou": 0.8567537466818994
+  },
+  {
+   "image": "2 (227).jpg",
+   "class": "elephant",
+   "rel_size": 0.150760173564,
+   "click_iou": 0.7300332179568146,
+   "sloppy_box_iou": 0.7680302446511931,
+   "sam_box_iou": 0.9411714076155029
+  },
+  {
+   "image": "2 (227).jpg",
+   "class": "elephant",
+   "rel_size": 0.088801690815,
+   "click_iou": 0.6691400742982413,
+   "sloppy_box_iou": 0.8541064341465058,
+   "sam_box_iou": 0.7708779783138333
+  },
+  {
+   "image": "2 (227).jpg",
+   "class": "elephant",
+   "rel_size": 0.06642517115700002,
+   "click_iou": 0.0,
+   "sloppy_box_iou": 0.8153311175781417,
+   "sam_box_iou": 0.8365748015196529
+  },
+  {
+   "image": "2 (234).jpg",
+   "class": "elephant",
+   "rel_size": 0.26360889704400003,
+   "click_iou": 0.8357084684455458,
+   "sloppy_box_iou": 0.854304807615604,
+   "sam_box_iou": 0.8411175847461642
+  },
+  {
+   "image": "2 (243).jpg",
+   "class": "elephant",
+   "rel_size": 0.40531707280400003,
+   "click_iou": 0.921701589366214,
+   "sloppy_box_iou": 0.8165854683627475,
+   "sam_box_iou": 0.9245507442019675
+  },
+  {
+   "image": "2 (246).jpg",
+   "class": "elephant",
+   "rel_size": 0.21891673897800001,
+   "click_iou": 0.8265176461777035,
+   "sloppy_box_iou": 0.7262606433171322,
+   "sam_box_iou": 0.9413566929068952
+  },
+  {
+   "image": "2 (246).jpg",
+   "class": "elephant",
+   "rel_size": 0.03630698034200001,
+   "click_iou": 0.8894005633433996,
+   "sloppy_box_iou": 0.8784913291454868,
+   "sam_box_iou": 0.883838703143007
+  },
+  {
+   "image": "2 (249).jpg",
+   "class": "elephant",
+   "rel_size": 0.58785653731,
+   "click_iou": 0.7635042820419524,
+   "sloppy_box_iou": 0.7444546414935383,
+   "sam_box_iou": 0.9424177524552021
+  },
+  {
+   "image": "2 (268).jpg",
+   "class": "elephant",
+   "rel_size": 0.29998328750000003,
+   "click_iou": 0.9321637451213804,
+   "sloppy_box_iou": 0.8771008110381059,
+   "sam_box_iou": 0.9359224699000956
+  },
+  {
+   "image": "2 (268).jpg",
+   "class": "elephant",
+   "rel_size": 0.039678922804000004,
+   "click_iou": 0.9312707179324202,
+   "sloppy_box_iou": 0.690572875257666,
+   "sam_box_iou": 0.9286258661352036
+  },
+  {
+   "image": "2 (269).jpg",
+   "class": "elephant",
+   "rel_size": 0.33425655,
+   "click_iou": 0.7421305458960321,
+   "sloppy_box_iou": 0.6941792323207658,
+   "sam_box_iou": 0.7508236148524711
+  },
+  {
+   "image": "2 (270).jpg",
+   "class": "elephant",
+   "rel_size": 0.2325778,
+   "click_iou": 0.9521756266467527,
+   "sloppy_box_iou": 0.7003959052035778,
+   "sam_box_iou": 0.8968121516873904
+  },
+  {
+   "image": "2 (270).jpg",
+   "class": "elephant",
+   "rel_size": 0.357804172065,
+   "click_iou": 0.9505569814536182,
+   "sloppy_box_iou": 0.7104659748050751,
+   "sam_box_iou": 0.7236175438979184
+  },
+  {
+   "image": "2 (286).jpg",
+   "class": "elephant",
+   "rel_size": 0.191322048902,
+   "click_iou": 0.8238030089234066,
+   "sloppy_box_iou": 0.7439684303688586,
+   "sam_box_iou": 0.8320399248177597
+  },
+  {
+   "image": "2 (286).jpg",
+   "class": "elephant",
+   "rel_size": 0.03973299098400001,
+   "click_iou": 0.5150195112262005,
+   "sloppy_box_iou": 0.7659001004975614,
+   "sam_box_iou": 0.5257490843767464
+  },
+  {
+   "image": "2 (286).jpg",
+   "class": "elephant",
+   "rel_size": 0.24709460624999996,
+   "click_iou": 0.7720176244869277,
+   "sloppy_box_iou": 0.8918580826674289,
+   "sam_box_iou": 0.8761504421658879
+  },
+  {
+   "image": "2 (290).jpg",
+   "class": "elephant",
+   "rel_size": 0.7435070150759999,
+   "click_iou": 0.9704215123259176,
+   "sloppy_box_iou": 0.8620325535475066,
+   "sam_box_iou": 0.9644866675298355
+  },
+  {
+   "image": "2 (290).jpg",
+   "class": "zebra",
+   "rel_size": 0.160133084016,
+   "click_iou": 0.6959371826906102,
+   "sloppy_box_iou": 0.8356840678524587,
+   "sam_box_iou": 0.9137093440039091
+  },
+  {
+   "image": "2 (290).jpg",
+   "class": "zebra",
+   "rel_size": 0.139470808066,
+   "click_iou": 0.6712515663176283,
+   "sloppy_box_iou": 0.8907981250615952,
+   "sam_box_iou": 0.9457554280404754
+  },
+  {
+   "image": "2 (306).jpg",
+   "class": "elephant",
+   "rel_size": 0.668429794848,
+   "click_iou": 0.0,
+   "sloppy_box_iou": 0.7911529799010094,
+   "sam_box_iou": 0.684214397426752
+  },
+  {
+   "image": "2 (316).jpg",
+   "class": "elephant",
+   "rel_size": 0.302681841005,
+   "click_iou": 0.8057398100336268,
+   "sloppy_box_iou": 0.6740275601238171,
+   "sam_box_iou": 0.844262964332344
+  },
+  {
+   "image": "2 (323).jpg",
+   "class": "elephant",
+   "rel_size": 0.020782394468,
+   "click_iou": 0.9149535392763737,
+   "sloppy_box_iou": 0.7785198073167455,
+   "sam_box_iou": 0.9149535392763737
+  },
+  {
+   "image": "2 (323).jpg",
+   "class": "elephant",
+   "rel_size": 0.068622220608,
+   "click_iou": 0.4023760824680811,
+   "sloppy_box_iou": 0.7361574020785923,
+   "sam_box_iou": 0.6584892572590807
+  },
+  {
+   "image": "2 (323).jpg",
+   "class": "elephant",
+   "rel_size": 0.032400793792,
+   "click_iou": 0.852199500906211,
+   "sloppy_box_iou": 0.7106907266927796,
+   "sam_box_iou": 0.844522027925074
+  },
+  {
+   "image": "2 (323).jpg",
+   "class": "elephant",
+   "rel_size": 0.051520218750000006,
+   "click_iou": 0.8799617314420348,
+   "sloppy_box_iou": 0.8106835352941966,
+   "sam_box_iou": 0.879913448219459
+  },
+  {
+   "image": "2 (323).jpg",
+   "class": "elephant",
+   "rel_size": 0.133090360832,
+   "click_iou": 0.7825532308434165,
+   "sloppy_box_iou": 0.7067236600271071,
+   "sam_box_iou": 0.7177818900563057
+  },
+  {
+   "image": "2 (326).jpg",
+   "class": "elephant",
+   "rel_size": 0.505173477956,
+   "click_iou": 0.9537541889653245,
+   "sloppy_box_iou": 0.8296153211450514,
+   "sam_box_iou": 0.8688169926549875
+  },
+  {
+   "image": "2 (327).jpg",
+   "class": "elephant",
+   "rel_size": 0.43865547259300003,
+   "click_iou": 0.9648327516920178,
+   "sloppy_box_iou": 0.7716768347105947,
+   "sam_box_iou": 0.9630591620749368
+  },
+  {
+   "image": "2 (328).jpg",
+   "class": "elephant",
+   "rel_size": 0.396115370566,
+   "click_iou": 0.9454664320780393,
+   "sloppy_box_iou": 0.6852748501933953,
+   "sam_box_iou": 0.9040153761863825
+  },
+  {
+   "image": "2 (333).jpg",
+   "class": "elephant",
+   "rel_size": 0.31038511102199995,
+   "click_iou": 0.01069236210806764,
+   "sloppy_box_iou": 0.8241096902905916,
+   "sam_box_iou": 0.9408259097937609
+  },
+  {
+   "image": "2 (339).jpg",
+   "class": "elephant",
+   "rel_size": 0.617362458657,
+   "click_iou": 0.847086464716474,
+   "sloppy_box_iou": 0.8293621671520945,
+   "sam_box_iou": 0.9013868791213762
+  },
+  {
+   "image": "2 (34).jpg",
+   "class": "elephant",
+   "rel_size": 0.31190217534000003,
+   "click_iou": 0.9873797141596274,
+   "sloppy_box_iou": 0.7532138430181028,
+   "sam_box_iou": 0.9873797141596274
+  },
+  {
+   "image": "2 (34).jpg",
+   "class": "elephant",
+   "rel_size": 0.10458643540799999,
+   "click_iou": 0.9536946085266859,
+   "sloppy_box_iou": 0.8212427531008034,
+   "sam_box_iou": 0.9577641486567969
+  },
+  {
+   "image": "2 (341).jpg",
+   "class": "elephant",
+   "rel_size": 0.17813567831500002,
+   "click_iou": 0.9093753089347253,
+   "sloppy_box_iou": 0.7843761262676179,
+   "sam_box_iou": 0.9093753089347253
+  },
+  {
+   "image": "2 (341).jpg",
+   "class": "elephant",
+   "rel_size": 0.05621620000000001,
+   "click_iou": 0.8243636637231365,
+   "sloppy_box_iou": 0.7844654724079769,
+   "sam_box_iou": 0.8384153170820536
+  },
+  {
+   "image": "2 (343).jpg",
+   "class": "elephant",
+   "rel_size": 0.109755134375,
+   "click_iou": 0.8118706906205823,
+   "sloppy_box_iou": 0.6695437720183166,
+   "sam_box_iou": 0.8118706906205823
+  },
+  {
+   "image": "2 (353).jpg",
+   "class": "elephant",
+   "rel_size": 0.5824468327280001,
+   "click_iou": 0.9124563155426243,
+   "sloppy_box_iou": 0.8180181542131209,
+   "sam_box_iou": 0.9197636417063699
+  },
+  {
+   "image": "2 (366).jpg",
+   "class": "elephant",
+   "rel_size": 0.24164936030400003,
+   "click_iou": 0.8838623599475993,
+   "sloppy_box_iou": 0.7675721584561983,
+   "sam_box_iou": 0.8939062504015493
+  },
+  {
+   "image": "2 (374).jpg",
+   "class": "elephant",
+   "rel_size": 0.07223185426499999,
+   "click_iou": 0.9417744234596672,
+   "sloppy_box_iou": 0.7631284360262515,
+   "sam_box_iou": 0.9420221999257898
+  },
+  {
+   "image": "2 (376).jpg",
+   "class": "elephant",
+   "rel_size": 0.25074932537999994,
+   "click_iou": 0.7905309732128152,
+   "sloppy_box_iou": 0.7987557817413157,
+   "sam_box_iou": 0.736937743100456
+  },
+  {
+   "image": "2 (53).jpg",
+   "class": "elephant",
+   "rel_size": 0.38485715625,
+   "click_iou": 0.9605381389748134,
+   "sloppy_box_iou": 0.7708122095775547,
+   "sam_box_iou": 0.8818055046326156
+  },
+  {
+   "image": "2 (62).jpg",
+   "class": "elephant",
+   "rel_size": 0.16697265625000002,
+   "click_iou": 0.8240145046204235,
+   "sloppy_box_iou": 0.7283582391127074,
+   "sam_box_iou": 0.962451748742543
+  },
+  {
+   "image": "2 (62).jpg",
+   "class": "elephant",
+   "rel_size": 0.060429475,
+   "click_iou": 0.8584387006506342,
+   "sloppy_box_iou": 0.7527279859005284,
+   "sam_box_iou": 0.8914058495461029
+  },
+  {
+   "image": "2 (63).jpg",
+   "class": "elephant",
+   "rel_size": 0.619893661884,
+   "click_iou": 0.7265699820057937,
+   "sloppy_box_iou": 0.8066186860966115,
+   "sam_box_iou": 0.895236745638625
+  },
+  {
+   "image": "2 (63).jpg",
+   "class": "elephant",
+   "rel_size": 0.22375629368399996,
+   "click_iou": 0.6228022681983305,
+   "sloppy_box_iou": 0.8288875162627714,
+   "sam_box_iou": 0.6267691616263454
+  },
+  {
+   "image": "2 (66).jpg",
+   "class": "elephant",
+   "rel_size": 0.3021484375,
+   "click_iou": 0.9725490196078431,
+   "sloppy_box_iou": 0.7860441560109895,
+   "sam_box_iou": 0.9776987718164188
+  },
+  {
+   "image": "2 (71).jpg",
+   "class": "elephant",
+   "rel_size": 0.15905879999999997,
+   "click_iou": 0.41124266438500956,
+   "sloppy_box_iou": 0.7743611821612734,
+   "sam_box_iou": 0.8771728368598873
+  },
+  {
+   "image": "2 (71).jpg",
+   "class": "elephant",
+   "rel_size": 0.035900703088,
+   "click_iou": 0.8066350786526835,
+   "sloppy_box_iou": 0.7527582511073889,
+   "sam_box_iou": 0.9047614389305565
+  },
+  {
+   "image": "2 (71).jpg",
+   "class": "elephant",
+   "rel_size": 0.04235295000000001,
+   "click_iou": 0.8189234405020609,
+   "sloppy_box_iou": 0.9013078902273101,
+   "sam_box_iou": 0.8359373258463904
+  },
+  {
+   "image": "2 (72).jpg",
+   "class": "elephant",
+   "rel_size": 0.6878382875,
+   "click_iou": 0.8586059901305101,
+   "sloppy_box_iou": 0.7784062879115301,
+   "sam_box_iou": 0.8569071022999599
+  },
+  {
+   "image": "2 (73).jpg",
+   "class": "elephant",
+   "rel_size": 0.5252164377390001,
+   "click_iou": 0.9713319893448081,
+   "sloppy_box_iou": 0.8202609341111508,
+   "sam_box_iou": 0.8900516735247133
+  },
+  {
+   "image": "2 (73).jpg",
+   "class": "elephant",
+   "rel_size": 0.3914341632719999,
+   "click_iou": 0.9550649047463593,
+   "sloppy_box_iou": 0.8045225936250131,
+   "sam_box_iou": 0.8997599340533304
+  },
+  {
+   "image": "2 (78).jpg",
+   "class": "elephant",
+   "rel_size": 0.145755349479,
+   "click_iou": 0.9415176643279777,
+   "sloppy_box_iou": 0.6750081453091435,
+   "sam_box_iou": 0.9286197163374329
+  },
+  {
+   "image": "2 (83).jpg",
+   "class": "elephant",
+   "rel_size": 0.42966843749999994,
+   "click_iou": 0.9733751896032293,
+   "sloppy_box_iou": 0.7003612204421548,
+   "sam_box_iou": 0.9733751896032293
+  },
+  {
+   "image": "2 (85).jpg",
+   "class": "elephant",
+   "rel_size": 0.210805183216,
+   "click_iou": 0.5313125979177391,
+   "sloppy_box_iou": 0.8418593001542016,
+   "sam_box_iou": 0.8253481883225936
+  },
+  {
+   "image": "2 (85).jpg",
+   "class": "elephant",
+   "rel_size": 0.5428548937500001,
+   "click_iou": 0.8032758138376273,
+   "sloppy_box_iou": 0.7607368853606407,
+   "sam_box_iou": 0.8802367068172754
+  },
+  {
+   "image": "2 (95).jpg",
+   "class": "elephant",
+   "rel_size": 0.147135534375,
+   "click_iou": 0.7237958025272431,
+   "sloppy_box_iou": 0.7218181250445803,
+   "sam_box_iou": 0.7158098189697069
+  },
+  {
+   "image": "2 (95).jpg",
+   "class": "elephant",
+   "rel_size": 0.084609375,
+   "click_iou": 0.6808248691905202,
+   "sloppy_box_iou": 0.9052459734253971,
+   "sam_box_iou": 0.9585641735918744
+  },
+  {
+   "image": "2 (97).jpg",
+   "class": "elephant",
+   "rel_size": 0.36858848125000004,
+   "click_iou": 0.741288808636356,
+   "sloppy_box_iou": 0.7152501128833959,
+   "sam_box_iou": 0.8739206292404689
+  },
+  {
+   "image": "2 (97).jpg",
+   "class": "elephant",
+   "rel_size": 0.04297978125,
+   "click_iou": 0.728678036126694,
+   "sloppy_box_iou": 0.7106781976582731,
+   "sam_box_iou": 0.8806957963764961
+  },
+  {
+   "image": "2 (97).jpg",
+   "class": "elephant",
+   "rel_size": 0.22029026250000003,
+   "click_iou": 0.37288896379023706,
+   "sloppy_box_iou": 0.7074665198880685,
+   "sam_box_iou": 0.6418800204961332
+  },
+  {
+   "image": "3 (12).jpg",
+   "class": "rhino",
+   "rel_size": 0.6208522027400001,
+   "click_iou": 0.9709228589209237,
+   "sloppy_box_iou": 0.8062479865287409,
+   "sam_box_iou": 0.9722211858695913
+  },
+  {
+   "image": "3 (120).jpg",
+   "class": "rhino",
+   "rel_size": 0.676860541714,
+   "click_iou": 0.9820155298466038,
+   "sloppy_box_iou": 0.8642494543799797,
+   "sam_box_iou": 0.9834084600416941
+  },
+  {
+   "image": "3 (122).jpg",
+   "class": "rhino",
+   "rel_size": 0.751486089033,
+   "click_iou": 0.9745228178202723,
+   "sloppy_box_iou": 0.6071133352512998,
+   "sam_box_iou": 0.7322066500784947
+  },
+  {
+   "image": "3 (123).jpg",
+   "class": "rhino",
+   "rel_size": 0.081760780932,
+   "click_iou": 0.905059268350326,
+   "sloppy_box_iou": 0.7979433801354726,
+   "sam_box_iou": 0.9111585685737253
+  },
+  {
+   "image": "3 (123).jpg",
+   "class": "rhino",
+   "rel_size": 0.5951789120000001,
+   "click_iou": 0.98250844624739,
+   "sloppy_box_iou": 0.8255669593889148,
+   "sam_box_iou": 0.966093068333402
+  },
+  {
+   "image": "3 (129).jpg",
+   "class": "rhino",
+   "rel_size": 0.3782814750000001,
+   "click_iou": 0.9494521407636995,
+   "sloppy_box_iou": 0.6900454858331522,
+   "sam_box_iou": 0.9553553452932544
+  },
+  {
+   "image": "3 (132).jpg",
+   "class": "rhino",
+   "rel_size": 0.8929281731480001,
+   "click_iou": 0.9416604967982765,
+   "sloppy_box_iou": 0.7124622479845806,
+   "sam_box_iou": 0.7644784408361173
+  },
+  {
+   "image": "3 (139).jpg",
+   "class": "rhino",
+   "rel_size": 0.45960179875,
+   "click_iou": 0.8716784857883456,
+   "sloppy_box_iou": 0.7882558890933956,
+   "sam_box_iou": 0.9440509179469349
+  },
+  {
+   "image": "3 (143).jpg",
+   "class": "rhino",
+   "rel_size": 0.34670640375,
+   "click_iou": 0.9757221544365452,
+   "sloppy_box_iou": 0.8085124592905718,
+   "sam_box_iou": 0.942782557416204
+  },
+  {
+   "image": "3 (144).jpg",
+   "class": "rhino",
+   "rel_size": 0.14623947812500002,
+   "click_iou": 0.8449333393518103,
+   "sloppy_box_iou": 0.7238616138399733,
+   "sam_box_iou": 0.935860874632434
+  },
+  {
+   "image": "3 (144).jpg",
+   "class": "rhino",
+   "rel_size": 0.74871875,
+   "click_iou": 0.9850696862910067,
+   "sloppy_box_iou": 0.7730994803758217,
+   "sam_box_iou": 0.978929581734367
+  },
+  {
+   "image": "3 (146).jpg",
+   "class": "rhino",
+   "rel_size": 0.383931738432,
+   "click_iou": 0.938344513305023,
+   "sloppy_box_iou": 0.9255450810203427,
+   "sam_box_iou": 0.9402568487303108
+  },
+  {
+   "image": "3 (157).jpg",
+   "class": "rhino",
+   "rel_size": 0.30148091,
+   "click_iou": 0.879648118962542,
+   "sloppy_box_iou": 0.8104291110876688,
+   "sam_box_iou": 0.9844353380068462
+  },
+  {
+   "image": "3 (164).jpg",
+   "class": "rhino",
+   "rel_size": 0.18515383696,
+   "click_iou": 0.9611994174532629,
+   "sloppy_box_iou": 0.6184979953142387,
+   "sam_box_iou": 0.9291709291712534
+  },
+  {
+   "image": "3 (166).jpg",
+   "class": "rhino",
+   "rel_size": 0.24578771246599998,
+   "click_iou": 0.9861420468869573,
+   "sloppy_box_iou": 0.8636798306218196,
+   "sam_box_iou": 0.9717289282207282
+  },
+  {
+   "image": "3 (166).jpg",
+   "class": "rhino",
+   "rel_size": 0.6875285972490001,
+   "click_iou": 0.8736287685690994,
+   "sloppy_box_iou": 0.74780412926837,
+   "sam_box_iou": 0.80937081351895
+  },
+  {
+   "image": "3 (173).jpg",
+   "class": "rhino",
+   "rel_size": 0.5787099,
+   "click_iou": 0.9807750470325131,
+   "sloppy_box_iou": 0.9169324108370024,
+   "sam_box_iou": 0.9807750470325131
+  },
+  {
+   "image": "3 (192).jpg",
+   "class": "rhino",
+   "rel_size": 0.10263678880699999,
+   "click_iou": 0.9254301151370702,
+   "sloppy_box_iou": 0.7825203478281353,
+   "sam_box_iou": 0.9295431378710127
+  },
+  {
+   "image": "3 (192).jpg",
+   "class": "rhino",
+   "rel_size": 0.281235746638,
+   "click_iou": 0.656486224073459,
+   "sloppy_box_iou": 0.70009113541121,
+   "sam_box_iou": 0.8044723938316604
+  },
+  {
+   "image": "3 (206).jpg",
+   "class": "rhino",
+   "rel_size": 0.21365121613200003,
+   "click_iou": 0.8822790874428683,
+   "sloppy_box_iou": 0.8092833070561054,
+   "sam_box_iou": 0.8763796748886803
+  },
+  {
+   "image": "3 (209).jpg",
+   "class": "rhino",
+   "rel_size": 0.220198645608,
+   "click_iou": 0.9534034619604373,
+   "sloppy_box_iou": 0.6311458768621534,
+   "sam_box_iou": 0.660712077618894
+  },
+  {
+   "image": "3 (209).jpg",
+   "class": "rhino",
+   "rel_size": 0.0136824,
+   "click_iou": 0.8425260025856411,
+   "sloppy_box_iou": 0.7277153902052976,
+   "sam_box_iou": 0.852676918279444
+  },
+  {
+   "image": "3 (209).jpg",
+   "class": "rhino",
+   "rel_size": 0.083805034586,
+   "click_iou": 0.9317053278236591,
+   "sloppy_box_iou": 0.687755152318426,
+   "sam_box_iou": 0.9280800152640339
+  },
+  {
+   "image": "3 (213).jpg",
+   "class": "rhino",
+   "rel_size": 0.327297078125,
+   "click_iou": 0.9444956503663156,
+   "sloppy_box_iou": 0.8016150310563925,
+   "sam_box_iou": 0.9461129374388606
+  },
+  {
+   "image": "3 (214).jpg",
+   "class": "rhino",
+   "rel_size": 0.13339536875,
+   "click_iou": 0.8013115963824006,
+   "sloppy_box_iou": 0.6774519957300627,
+   "sam_box_iou": 0.8189154940782319
+  },
+  {
+   "image": "3 (219).jpg",
+   "class": "rhino",
+   "rel_size": 0.33112541693399994,
+   "click_iou": 0.949236418003454,
+   "sloppy_box_iou": 0.6818076821003533,
+   "sam_box_iou": 0.8993772554928493
+  },
+  {
+   "image": "3 (219).jpg",
+   "class": "rhino",
+   "rel_size": 0.061059083066000004,
+   "click_iou": 0.9010424322548383,
+   "sloppy_box_iou": 0.7767544030061047,
+   "sam_box_iou": 0.8978307533628661
+  },
+  {
+   "image": "3 (228).jpg",
+   "class": "rhino",
+   "rel_size": 0.3656968374999999,
+   "click_iou": 0.9087487135084807,
+   "sloppy_box_iou": 0.7938365503733658,
+   "sam_box_iou": 0.8995388247002836
+  },
+  {
+   "image": "3 (228).jpg",
+   "class": "rhino",
+   "rel_size": 0.118660421685,
+   "click_iou": 0.8633279377247237,
+   "sloppy_box_iou": 0.6797674827895595,
+   "sam_box_iou": 0.8650650160702463
+  },
+  {
+   "image": "3 (232).jpg",
+   "class": "rhino",
+   "rel_size": 0.39509642333200007,
+   "click_iou": 0.9424039387444334,
+   "sloppy_box_iou": 0.69939946103852,
+   "sam_box_iou": 0.9514914052966118
+  },
+  {
+   "image": "3 (232).jpg",
+   "class": "rhino",
+   "rel_size": 0.116875229392,
+   "click_iou": 0.9184367982085148,
+   "sloppy_box_iou": 0.8122843955968302,
+   "sam_box_iou": 0.9295469207674887
+  },
+  {
+   "image": "3 (233).jpg",
+   "class": "rhino",
+   "rel_size": 0.5294446792649999,
+   "click_iou": 0.9529122977944645,
+   "sloppy_box_iou": 0.7818029237659375,
+   "sam_box_iou": 0.9529122977944645
+  },
+  {
+   "image": "3 (233).jpg",
+   "class": "rhino",
+   "rel_size": 0.018623325,
+   "click_iou": 0.7160184029935426,
+   "sloppy_box_iou": 0.7790103633354285,
+   "sam_box_iou": 0.7220264763892309
+  },
+  {
+   "image": "3 (240).jpg",
+   "class": "rhino",
+   "rel_size": 0.24723791910899998,
+   "click_iou": 0.930975372315875,
+   "sloppy_box_iou": 0.7703345384422858,
+   "sam_box_iou": 0.937948970610376
+  },
+  {
+   "image": "3 (256).jpg",
+   "class": "rhino",
+   "rel_size": 0.318532309185,
+   "click_iou": 0.8593437942109204,
+   "sloppy_box_iou": 0.7382803626262486,
+   "sam_box_iou": 0.7850314180378468
+  },
+  {
+   "image": "3 (261).jpg",
+   "class": "rhino",
+   "rel_size": 0.10508890439199998,
+   "click_iou": 0.8041355026314411,
+   "sloppy_box_iou": 0.7549013122969624,
+   "sam_box_iou": 0.8064833435150366
+  },
+  {
+   "image": "3 (265).jpg",
+   "class": "rhino",
+   "rel_size": 0.14483741364,
+   "click_iou": 0.7614487780618997,
+   "sloppy_box_iou": 0.834690139924954,
+   "sam_box_iou": 0.7503976978962705
+  },
+  {
+   "image": "3 (265).jpg",
+   "class": "rhino",
+   "rel_size": 0.041887555151999996,
+   "click_iou": 0.8664544387117897,
+   "sloppy_box_iou": 0.6914861459363306,
+   "sam_box_iou": 0.8664544387117897
+  },
+  {
+   "image": "3 (266).jpg",
+   "class": "rhino",
+   "rel_size": 0.031334428125,
+   "click_iou": 0.29527164545780277,
+   "sloppy_box_iou": 0.7647679779280399,
+   "sam_box_iou": 0.8875958965805624
+  },
+  {
+   "image": "3 (266).jpg",
+   "class": "rhino",
+   "rel_size": 0.04781664375,
+   "click_iou": 0.4902736047507386,
+   "sloppy_box_iou": 0.8149407793732969,
+   "sam_box_iou": 0.7788066977731937
+  },
+  {
+   "image": "3 (266).jpg",
+   "class": "rhino",
+   "rel_size": 0.063194620608,
+   "click_iou": 0.7910134199369162,
+   "sloppy_box_iou": 0.6996373295310637,
+   "sam_box_iou": 0.7593557128576338
+  },
+  {
+   "image": "3 (271).jpg",
+   "class": "rhino",
+   "rel_size": 0.519117979392,
+   "click_iou": 0.9399691894527864,
+   "sloppy_box_iou": 0.7817510967780664,
+   "sam_box_iou": 0.785652372999386
+  },
+  {
+   "image": "3 (272).jpg",
+   "class": "rhino",
+   "rel_size": 0.35184116249999997,
+   "click_iou": 0.9100789781147096,
+   "sloppy_box_iou": 0.6987980027996292,
+   "sam_box_iou": 0.9089331202409289
+  },
+  {
+   "image": "3 (281).jpg",
+   "class": "rhino",
+   "rel_size": 0.33020172318400004,
+   "click_iou": 0.9354772640150365,
+   "sloppy_box_iou": 0.7279757287580487,
+   "sam_box_iou": 0.890652645900279
+  },
+  {
+   "image": "3 (287).jpg",
+   "class": "rhino",
+   "rel_size": 0.305403227238,
+   "click_iou": 0.8734485398981309,
+   "sloppy_box_iou": 0.9065385839870133,
+   "sam_box_iou": 0.8675575522559063
+  },
+  {
+   "image": "3 (314).jpg",
+   "class": "rhino",
+   "rel_size": 0.065521490076,
+   "click_iou": 0.7399041202300596,
+   "sloppy_box_iou": 0.6821047247936833,
+   "sam_box_iou": 0.9007660883171903
+  },
+  {
+   "image": "3 (314).jpg",
+   "class": "rhino",
+   "rel_size": 0.14103044999999997,
+   "click_iou": 0.7126911281278033,
+   "sloppy_box_iou": 0.7314572603694369,
+   "sam_box_iou": 0.7682131035440641
+  },
+  {
+   "image": "3 (320).jpg",
+   "class": "rhino",
+   "rel_size": 0.44800501710299995,
+   "click_iou": 0.9503508516340827,
+   "sloppy_box_iou": 0.6832570030528495,
+   "sam_box_iou": 0.8279408711061725
+  },
+  {
+   "image": "3 (323).jpg",
+   "class": "rhino",
+   "rel_size": 0.24430328861900003,
+   "click_iou": 0.8994028880061693,
+   "sloppy_box_iou": 0.8113717072695048,
+   "sam_box_iou": 0.9136184832455883
+  },
+  {
+   "image": "3 (323).jpg",
+   "class": "rhino",
+   "rel_size": 0.08102209375000001,
+   "click_iou": 0.5756835156862559,
+   "sloppy_box_iou": 0.8065596175362185,
+   "sam_box_iou": 0.8789012153449397
+  },
+  {
+   "image": "3 (328).jpg",
+   "class": "rhino",
+   "rel_size": 0.375868035684,
+   "click_iou": 0.9667519305796847,
+   "sloppy_box_iou": 0.7323712429128715,
+   "sam_box_iou": 0.8756914033217887
+  },
+  {
+   "image": "3 (328).jpg",
+   "class": "rhino",
+   "rel_size": 0.41020264999999995,
+   "click_iou": 0.8610920047011453,
+   "sloppy_box_iou": 0.811385909254685,
+   "sam_box_iou": 0.9314590187869476
+  },
+  {
+   "image": "3 (329).jpg",
+   "class": "rhino",
+   "rel_size": 0.195899671875,
+   "click_iou": 0.8624452372648111,
+   "sloppy_box_iou": 0.7594813821628991,
+   "sam_box_iou": 0.8624452372648111
+  },
+  {
+   "image": "3 (329).jpg",
+   "class": "rhino",
+   "rel_size": 0.120091844869,
+   "click_iou": 0.8716475790455648,
+   "sloppy_box_iou": 0.7476433137643754,
+   "sam_box_iou": 0.824869919218893
+  },
+  {
+   "image": "3 (334).jpg",
+   "class": "rhino",
+   "rel_size": 0.6923130603040001,
+   "click_iou": 0.962352462944532,
+   "sloppy_box_iou": 0.827761612838648,
+   "sam_box_iou": 0.9599778950420874
+  },
+  {
+   "image": "3 (337).jpg",
+   "class": "rhino",
+   "rel_size": 0.40702232867400007,
+   "click_iou": 0.9529484724546768,
+   "sloppy_box_iou": 0.9658448387880293,
+   "sam_box_iou": 0.9581843013632643
+  },
+  {
+   "image": "3 (351).jpg",
+   "class": "rhino",
+   "rel_size": 0.311516179434,
+   "click_iou": 0.9147287309343068,
+   "sloppy_box_iou": 0.7490313935731212,
+   "sam_box_iou": 0.9212161687423516
+  },
+  {
+   "image": "3 (351).jpg",
+   "class": "rhino",
+   "rel_size": 0.08344592187500001,
+   "click_iou": 0.8309086404949013,
+   "sloppy_box_iou": 0.8359130467831436,
+   "sam_box_iou": 0.842611579093421
+  },
+  {
+   "image": "3 (354).jpg",
+   "class": "rhino",
+   "rel_size": 0.3990855419339999,
+   "click_iou": 0.8999578248549963,
+   "sloppy_box_iou": 0.8196862754874409,
+   "sam_box_iou": 0.9055532992133132
+  },
+  {
+   "image": "3 (46).jpg",
+   "class": "rhino",
+   "rel_size": 0.344345925555,
+   "click_iou": 0.9723780015270735,
+   "sloppy_box_iou": 0.726049822879326,
+   "sam_box_iou": 0.8480001543571417
+  },
+  {
+   "image": "3 (52).jpg",
+   "class": "rhino",
+   "rel_size": 0.76989927318,
+   "click_iou": 0.448946205748599,
+   "sloppy_box_iou": 0.7482828583220559,
+   "sam_box_iou": 0.8636489802693048
+  },
+  {
+   "image": "3 (54).jpg",
+   "class": "rhino",
+   "rel_size": 0.3604418825,
+   "click_iou": 0.9864853090578843,
+   "sloppy_box_iou": 0.7982129783719675,
+   "sam_box_iou": 0.9864853090578843
+  },
+  {
+   "image": "3 (55).jpg",
+   "class": "rhino",
+   "rel_size": 0.0666666,
+   "click_iou": 0.767677535354303,
+   "sloppy_box_iou": 0.8002380868176203,
+   "sam_box_iou": 0.7484855969704455
+  },
+  {
+   "image": "3 (55).jpg",
+   "class": "rhino",
+   "rel_size": 0.080807919192,
+   "click_iou": 0.7875015750023624,
+   "sloppy_box_iou": 0.7971100018109846,
+   "sam_box_iou": 0.8616643067440383
+  },
+  {
+   "image": "3 (58).jpg",
+   "class": "rhino",
+   "rel_size": 0.255123935523,
+   "click_iou": 0.9708058810267864,
+   "sloppy_box_iou": 0.8033946843661953,
+   "sam_box_iou": 0.9698660561823694
+  },
+  {
+   "image": "3 (59).jpg",
+   "class": "rhino",
+   "rel_size": 0.323174927075,
+   "click_iou": 0.9654526473507538,
+   "sloppy_box_iou": 0.6987951112142592,
+   "sam_box_iou": 0.9654526473507538
+  },
+  {
+   "image": "3 (67).jpg",
+   "class": "rhino",
+   "rel_size": 0.630164200757,
+   "click_iou": 0.9723641007019475,
+   "sloppy_box_iou": 0.7751886963448056,
+   "sam_box_iou": 0.8892870779827086
+  },
+  {
+   "image": "3 (7).jpg",
+   "class": "rhino",
+   "rel_size": 0.28209604,
+   "click_iou": 0.945614135211569,
+   "sloppy_box_iou": 0.7957030554257196,
+   "sam_box_iou": 0.9327864764746053
+  },
+  {
+   "image": "3 (79).jpg",
+   "class": "rhino",
+   "rel_size": 0.651723616928,
+   "click_iou": 0.9522434190585682,
+   "sloppy_box_iou": 0.7703555507540744,
+   "sam_box_iou": 0.7625434044895539
+  },
+  {
+   "image": "3 (8).jpg",
+   "class": "rhino",
+   "rel_size": 0.34919324302200005,
+   "click_iou": 0.756675707523348,
+   "sloppy_box_iou": 0.656924102622417,
+   "sam_box_iou": 0.841415318560539
+  },
+  {
+   "image": "3 (83).jpg",
+   "class": "rhino",
+   "rel_size": 0.536878184375,
+   "click_iou": 0.9567963712095081,
+   "sloppy_box_iou": 0.842250815367706,
+   "sam_box_iou": 0.9317581248174337
+  },
+  {
+   "image": "3 (90).jpg",
+   "class": "rhino",
+   "rel_size": 0.371833239375,
+   "click_iou": 0.6994101636260014,
+   "sloppy_box_iou": 0.7086401619082529,
+   "sam_box_iou": 0.8774111045949307
+  },
+  {
+   "image": "3 (90).jpg",
+   "class": "rhino",
+   "rel_size": 0.19586085736,
+   "click_iou": 0.3682097251257025,
+   "sloppy_box_iou": 0.8764152315696117,
+   "sam_box_iou": 0.9407046769628036
+  },
+  {
+   "image": "3 (93).jpg",
+   "class": "rhino",
+   "rel_size": 0.15207351459299998,
+   "click_iou": 0.70190190255709,
+   "sloppy_box_iou": 0.7427204085952743,
+   "sam_box_iou": 0.782291334538226
+  },
+  {
+   "image": "3 (97).jpg",
+   "class": "rhino",
+   "rel_size": 0.637096922202,
+   "click_iou": 0.9783642248705164,
+   "sloppy_box_iou": 0.8240186612996383,
+   "sam_box_iou": 0.9647867881715292
+  },
+  {
+   "image": "4 (102).jpg",
+   "class": "zebra",
+   "rel_size": 0.5184721125,
+   "click_iou": 0.7539816882007904,
+   "sloppy_box_iou": 0.8591803908116907,
+   "sam_box_iou": 0.899883596850457
+  },
+  {
+   "image": "4 (102).jpg",
+   "class": "zebra",
+   "rel_size": 0.584924243362,
+   "click_iou": 0.6731702354804087,
+   "sloppy_box_iou": 0.7292565448842154,
+   "sam_box_iou": 0.5998194640031304
+  },
+  {
+   "image": "4 (105).jpg",
+   "class": "zebra",
+   "rel_size": 0.031377037499999996,
+   "click_iou": 0.88593538938922,
+   "sloppy_box_iou": 0.8112978276252807,
+   "sam_box_iou": 0.9519035479616871
+  },
+  {
+   "image": "4 (105).jpg",
+   "class": "zebra",
+   "rel_size": 0.050097775,
+   "click_iou": 0.8187115096428934,
+   "sloppy_box_iou": 0.7909454557447829,
+   "sam_box_iou": 0.838204640824867
+  },
+  {
+   "image": "4 (107).jpg",
+   "class": "zebra",
+   "rel_size": 0.8490807,
+   "click_iou": 0.596495187262015,
+   "sloppy_box_iou": 0.6342175648868659,
+   "sam_box_iou": 0.0
+  },
+  {
+   "image": "4 (112).jpg",
+   "class": "zebra",
+   "rel_size": 0.7167993875,
+   "click_iou": 0.8077727756741536,
+   "sloppy_box_iou": 0.7299958144607757,
+   "sam_box_iou": 0.9380096561349401
+  },
+  {
+   "image": "4 (112).jpg",
+   "class": "zebra",
+   "rel_size": 0.5737994,
+   "click_iou": 0.6537018540625488,
+   "sloppy_box_iou": 0.787269310044125,
+   "sam_box_iou": 0.8230657768825339
+  },
+  {
+   "image": "4 (116).jpg",
+   "class": "zebra",
+   "rel_size": 0.027171761399999994,
+   "click_iou": 0.4489247660081708,
+   "sloppy_box_iou": 0.7735255260948796,
+   "sam_box_iou": 0.8767312078996821
+  },
+  {
+   "image": "4 (116).jpg",
+   "class": "zebra",
+   "rel_size": 0.017637815015999994,
+   "click_iou": 0.30787584018301056,
+   "sloppy_box_iou": 0.7488111589410835,
+   "sam_box_iou": 0.7567711300367059
+  },
+  {
+   "image": "4 (131).jpg",
+   "class": "zebra",
+   "rel_size": 0.011131361789999999,
+   "click_iou": 0.9041865317965183,
+   "sloppy_box_iou": 0.7807899221825809,
+   "sam_box_iou": 0.9262256909017543
+  },
+  {
+   "image": "4 (131).jpg",
+   "class": "zebra",
+   "rel_size": 0.0213408,
+   "click_iou": 0.822354597141269,
+   "sloppy_box_iou": 0.7483664915782149,
+   "sam_box_iou": 0.6765027371225012
+  },
+  {
+   "image": "4 (132).jpg",
+   "class": "zebra",
+   "rel_size": 0.073872248832,
+   "click_iou": 0.7800806820351444,
+   "sloppy_box_iou": 0.6320402548857169,
+   "sam_box_iou": 0.9607416199255606
+  },
+  {
+   "image": "4 (132).jpg",
+   "class": "zebra",
+   "rel_size": 0.089358007871,
+   "click_iou": 0.8848734816940497,
+   "sloppy_box_iou": 0.7207397673531257,
+   "sam_box_iou": 0.8638337051834509
+  },
+  {
+   "image": "4 (136).jpg",
+   "class": "zebra",
+   "rel_size": 0.08336656623399999,
+   "click_iou": 0.962903110161429,
+   "sloppy_box_iou": 0.6846745846922876,
+   "sam_box_iou": 0.962903110161429
+  },
+  {
+   "image": "4 (138).jpg",
+   "class": "zebra",
+   "rel_size": 0.5957937120000001,
+   "click_iou": 0.030211799214154844,
+   "sloppy_box_iou": 0.7338030955139913,
+   "sam_box_iou": 0.7687389018996035
+  },
+  {
+   "image": "4 (138).jpg",
+   "class": "zebra",
+   "rel_size": 0.25482825,
+   "click_iou": 0.3692906235589289,
+   "sloppy_box_iou": 0.7488657980400253,
+   "sam_box_iou": 0.7382134714609686
+  },
+  {
+   "image": "4 (148).jpg",
+   "class": "zebra",
+   "rel_size": 0.16973324178299998,
+   "click_iou": 0.8782410221078982,
+   "sloppy_box_iou": 0.9359717176411276,
+   "sam_box_iou": 0.8782410221078982
+  },
+  {
+   "image": "4 (148).jpg",
+   "class": "zebra",
+   "rel_size": 0.09835875,
+   "click_iou": 0.8704005570563565,
+   "sloppy_box_iou": 0.7872715440887547,
+   "sam_box_iou": 0.7862862175088935
+  },
+  {
+   "image": "4 (148).jpg",
+   "class": "zebra",
+   "rel_size": 0.072799525056,
+   "click_iou": 0.9067753491169347,
+   "sloppy_box_iou": 0.8447367455506387,
+   "sam_box_iou": 0.9570615663173103
+  },
+  {
+   "image": "4 (152).jpg",
+   "class": "zebra",
+   "rel_size": 0.130261448,
+   "click_iou": 0.5930277945497621,
+   "sloppy_box_iou": 0.6798118573218808,
+   "sam_box_iou": 0.8588266268927088
+  },
+  {
+   "image": "4 (152).jpg",
+   "class": "zebra",
+   "rel_size": 0.05664006,
+   "click_iou": 0.9231319612283668,
+   "sloppy_box_iou": 0.8657221303707197,
+   "sam_box_iou": 0.9231319612283668
+  },
+  {
+   "image": "4 (153).jpg",
+   "class": "zebra",
+   "rel_size": 0.149492053125,
+   "click_iou": 0.19205661371171967,
+   "sloppy_box_iou": 0.8405175556200257,
+   "sam_box_iou": 0.8392133664908931
+  },
+  {
+   "image": "4 (155).jpg",
+   "class": "zebra",
+   "rel_size": 0.442913203125,
+   "click_iou": 0.9606253962579762,
+   "sloppy_box_iou": 0.7501343587471869,
+   "sam_box_iou": 0.9791527321357276
+  },
+  {
+   "image": "4 (16).jpg",
+   "class": "zebra",
+   "rel_size": 0.14887158236,
+   "click_iou": 0.4730677683719453,
+   "sloppy_box_iou": 0.6734400809223338,
+   "sam_box_iou": 0.6832944825906093
+  },
+  {
+   "image": "4 (16).jpg",
+   "class": "zebra",
+   "rel_size": 0.316297199124,
+   "click_iou": 0.9421211479265215,
+   "sloppy_box_iou": 0.7111592618809451,
+   "sam_box_iou": 0.9648402823619382
+  },
+  {
+   "image": "4 (163).jpg",
+   "class": "elephant",
+   "rel_size": 0.7043752875,
+   "click_iou": 0.9897955143691779,
+   "sloppy_box_iou": 0.6796090308313469,
+   "sam_box_iou": 0.7776172513718407
+  },
+  {
+   "image": "4 (173).jpg",
+   "class": "zebra",
+   "rel_size": 0.063034103646,
+   "click_iou": 0.7532499137889163,
+   "sloppy_box_iou": 0.7143378564329502,
+   "sam_box_iou": 0.7339358194996606
+  },
+  {
+   "image": "4 (173).jpg",
+   "class": "zebra",
+   "rel_size": 0.056943311978999996,
+   "click_iou": 0.8949678750972007,
+   "sloppy_box_iou": 0.7378470687721677,
+   "sam_box_iou": 0.8519311560391792
+  },
+  {
+   "image": "4 (173).jpg",
+   "class": "zebra",
+   "rel_size": 0.034205538021,
+   "click_iou": 0.6400873226013334,
+   "sloppy_box_iou": 0.734048004527009,
+   "sam_box_iou": 0.8693425054955665
+  },
+  {
+   "image": "4 (179).jpg",
+   "class": "zebra",
+   "rel_size": 0.140579050521,
+   "click_iou": 0.4582996419189108,
+   "sloppy_box_iou": 0.7757840570292822,
+   "sam_box_iou": 0.9626062000239876
+  },
+  {
+   "image": "4 (179).jpg",
+   "class": "zebra",
+   "rel_size": 0.18188789375,
+   "click_iou": 0.4113456639943461,
+   "sloppy_box_iou": 0.8278860280139135,
+   "sam_box_iou": 0.8984962611221129
+  },
+  {
+   "image": "4 (179).jpg",
+   "class": "zebra",
+   "rel_size": 0.163073021875,
+   "click_iou": 0.8746210051278422,
+   "sloppy_box_iou": 0.7523807998254259,
+   "sam_box_iou": 0.6832477227210476
+  },
+  {
+   "image": "4 (18).jpg",
+   "class": "zebra",
+   "rel_size": 0.110416671354,
+   "click_iou": 0.8272405309202827,
+   "sloppy_box_iou": 0.6574005487381633,
+   "sam_box_iou": 0.7066037435886435
+  },
+  {
+   "image": "4 (19).jpg",
+   "class": "zebra",
+   "rel_size": 0.09879974999999999,
+   "click_iou": 0.8361853189748365,
+   "sloppy_box_iou": 0.7867248315698817,
+   "sam_box_iou": 0.8477779134222442
+  },
+  {
+   "image": "4 (19).jpg",
+   "class": "zebra",
+   "rel_size": 0.24294489375,
+   "click_iou": 0.9351129379270855,
+   "sloppy_box_iou": 0.6952252572645694,
+   "sam_box_iou": 0.8769131377829219
+  },
+  {
+   "image": "4 (191).jpg",
+   "class": "zebra",
+   "rel_size": 0.23650521250000003,
+   "click_iou": 0.6985967558476047,
+   "sloppy_box_iou": 0.7180905648522374,
+   "sam_box_iou": 0.9286776154000981
+  },
+  {
+   "image": "4 (196).jpg",
+   "class": "zebra",
+   "rel_size": 0.43620245199999996,
+   "click_iou": 0.8560953015947779,
+   "sloppy_box_iou": 0.7123145678179543,
+   "sam_box_iou": 0.8992592332473203
+  },
+  {
+   "image": "4 (199).jpg",
+   "class": "zebra",
+   "rel_size": 0.102430498611,
+   "click_iou": 0.6422580618035052,
+   "sloppy_box_iou": 0.6423059522838304,
+   "sam_box_iou": 0.6183033219439559
+  },
+  {
+   "image": "4 (199).jpg",
+   "class": "zebra",
+   "rel_size": 0.376296298148,
+   "click_iou": 0.7755423866511698,
+   "sloppy_box_iou": 0.8659620928641704,
+   "sam_box_iou": 0.9537218106123492
+  },
+  {
+   "image": "4 (199).jpg",
+   "class": "zebra",
+   "rel_size": 0.18520845,
+   "click_iou": 0.37364086145934655,
+   "sloppy_box_iou": 0.8769877974562496,
+   "sam_box_iou": 0.8793097990490902
+  },
+  {
+   "image": "4 (200).jpg",
+   "class": "zebra",
+   "rel_size": 0.37014778125000003,
+   "click_iou": 0.9649592892863077,
+   "sloppy_box_iou": 0.8023120151376923,
+   "sam_box_iou": 0.9451313085128413
+  },
+  {
+   "image": "4 (209).jpg",
+   "class": "zebra",
+   "rel_size": 0.8502234060410002,
+   "click_iou": 0.983529197225352,
+   "sloppy_box_iou": 0.7797537391829492,
+   "sam_box_iou": 0.7302252194237066
+  },
+  {
+   "image": "4 (210).jpg",
+   "class": "zebra",
+   "rel_size": 0.35786722,
+   "click_iou": 0.380528225375295,
+   "sloppy_box_iou": 0.6772018833870432,
+   "sam_box_iou": 0.5123594258134159
+  },
+  {
+   "image": "4 (210).jpg",
+   "class": "zebra",
+   "rel_size": 0.5088462225,
+   "click_iou": 0.6738024660395885,
+   "sloppy_box_iou": 0.7772318765364632,
+   "sam_box_iou": 0.9592419729904149
+  },
+  {
+   "image": "4 (213).jpg",
+   "class": "zebra",
+   "rel_size": 0.06925668749999998,
+   "click_iou": 0.10294878008021385,
+   "sloppy_box_iou": 0.6918206279412118,
+   "sam_box_iou": 0.7496797392998243
+  },
+  {
+   "image": "4 (213).jpg",
+   "class": "zebra",
+   "rel_size": 0.15447201562500004,
+   "click_iou": 0.5083726763850391,
+   "sloppy_box_iou": 0.7618709546457079,
+   "sam_box_iou": 0.6943251843795554
+  },
+  {
+   "image": "4 (213).jpg",
+   "class": "zebra",
+   "rel_size": 0.250876420988,
+   "click_iou": 0.73838271187721,
+   "sloppy_box_iou": 0.6884559276286443,
+   "sam_box_iou": 0.7940747908032668
+  },
+  {
+   "image": "4 (218).jpg",
+   "class": "zebra",
+   "rel_size": 0.7822661,
+   "click_iou": 0.9624456987058814,
+   "sloppy_box_iou": 0.8078070661470166,
+   "sam_box_iou": 0.8265268500257815
+  },
+  {
+   "image": "4 (222).jpg",
+   "class": "zebra",
+   "rel_size": 0.17603032500000002,
+   "click_iou": 0.9268759542593754,
+   "sloppy_box_iou": 0.7736280830171385,
+   "sam_box_iou": 0.8520848109761981
+  },
+  {
+   "image": "4 (222).jpg",
+   "class": "zebra",
+   "rel_size": 0.17625676761000003,
+   "click_iou": 0.9215485044383102,
+   "sloppy_box_iou": 0.7989151260945365,
+   "sam_box_iou": 0.730368952690172
+  },
+  {
+   "image": "4 (224).jpg",
+   "class": "zebra",
+   "rel_size": 0.597143665245,
+   "click_iou": 0.9223324402719101,
+   "sloppy_box_iou": 0.7221944917708203,
+   "sam_box_iou": 0.8196981188131236
+  },
+  {
+   "image": "4 (226).jpg",
+   "class": "zebra",
+   "rel_size": 0.34664501841200007,
+   "click_iou": 0.8181908127437091,
+   "sloppy_box_iou": 0.7920493161798793,
+   "sam_box_iou": 0.9387622468485649
+  },
+  {
+   "image": "4 (226).jpg",
+   "class": "zebra",
+   "rel_size": 0.18357259374999998,
+   "click_iou": 0.4029445975962596,
+   "sloppy_box_iou": 0.671101013535597,
+   "sam_box_iou": 0.826163715486803
+  },
+  {
+   "image": "4 (23).jpg",
+   "class": "zebra",
+   "rel_size": 0.62106695,
+   "click_iou": 0.5756335125175012,
+   "sloppy_box_iou": 0.7187686692063281,
+   "sam_box_iou": 0.8288617944758883
+  },
+  {
+   "image": "4 (233).jpg",
+   "class": "zebra",
+   "rel_size": 0.49831281068399996,
+   "click_iou": 0.9511293661888588,
+   "sloppy_box_iou": 0.7373945726728196,
+   "sam_box_iou": 0.8885672098623053
+  },
+  {
+   "image": "4 (234).jpg",
+   "class": "zebra",
+   "rel_size": 0.7643361499999999,
+   "click_iou": 0.9382263861777853,
+   "sloppy_box_iou": 0.7485413968995356,
+   "sam_box_iou": 0.7479344549117544
+  },
+  {
+   "image": "4 (235).jpg",
+   "class": "zebra",
+   "rel_size": 0.150981743412,
+   "click_iou": 0.2850421114222578,
+   "sloppy_box_iou": 0.7164375202239838,
+   "sam_box_iou": 0.5818183080945377
+  },
+  {
+   "image": "4 (235).jpg",
+   "class": "zebra",
+   "rel_size": 0.137782823712,
+   "click_iou": 0.48566070538752626,
+   "sloppy_box_iou": 0.7478539188680077,
+   "sam_box_iou": 0.7617290139193788
+  },
+  {
+   "image": "4 (235).jpg",
+   "class": "zebra",
+   "rel_size": 0.13645158769,
+   "click_iou": 0.6674298592614446,
+   "sloppy_box_iou": 0.7258054839458897,
+   "sam_box_iou": 0.8406077251917933
+  },
+  {
+   "image": "4 (235).jpg",
+   "class": "zebra",
+   "rel_size": 0.12226345,
+   "click_iou": 0.3402503090618399,
+   "sloppy_box_iou": 0.8202974851261938,
+   "sam_box_iou": 0.8160047357838995
+  },
+  {
+   "image": "4 (235).jpg",
+   "class": "zebra",
+   "rel_size": 0.11273655,
+   "click_iou": 0.2211915819053501,
+   "sloppy_box_iou": 0.8218369657973825,
+   "sam_box_iou": 0.7715706487336325
+  },
+  {
+   "image": "4 (243).jpg",
+   "class": "zebra",
+   "rel_size": 0.13630493788,
+   "click_iou": 0.9389060485267618,
+   "sloppy_box_iou": 0.7313709675660852,
+   "sam_box_iou": 0.9389060485267618
+  },
+  {
+   "image": "4 (252).jpg",
+   "class": "zebra",
+   "rel_size": 0.488085703674,
+   "click_iou": 0.5780798539663796,
+   "sloppy_box_iou": 0.7856481259699579,
+   "sam_box_iou": 0.7807728228831783
+  },
+  {
+   "image": "4 (252).jpg",
+   "class": "zebra",
+   "rel_size": 0.5774997,
+   "click_iou": 0.7095855029649631,
+   "sloppy_box_iou": 0.7703069786472564,
+   "sam_box_iou": 0.821658803710619
+  },
+  {
+   "image": "4 (254).jpg",
+   "class": "zebra",
+   "rel_size": 0.11015081469600001,
+   "click_iou": 0.7451808577028546,
+   "sloppy_box_iou": 0.7611453868773617,
+   "sam_box_iou": 0.8852420935558665
+  },
+  {
+   "image": "4 (254).jpg",
+   "class": "zebra",
+   "rel_size": 0.056292290815,
+   "click_iou": 0.36246484145456925,
+   "sloppy_box_iou": 0.7926809045361988,
+   "sam_box_iou": 0.8848663699305933
+  },
+  {
+   "image": "4 (254).jpg",
+   "class": "zebra",
+   "rel_size": 0.108946576647,
+   "click_iou": 0.4487428815609614,
+   "sloppy_box_iou": 0.7916890124550915,
+   "sam_box_iou": 0.785150439128825
+  },
+  {
+   "image": "4 (254).jpg",
+   "class": "zebra",
+   "rel_size": 0.10467169026600001,
+   "click_iou": 0.573482761853359,
+   "sloppy_box_iou": 0.7968776047674383,
+   "sam_box_iou": 0.9255504905294084
+  },
+  {
+   "image": "4 (257).jpg",
+   "class": "zebra",
+   "rel_size": 0.177165176837,
+   "click_iou": 0.5839140354909675,
+   "sloppy_box_iou": 0.7367100966535229,
+   "sam_box_iou": 0.8416405708103858
+  },
+  {
+   "image": "4 (257).jpg",
+   "class": "zebra",
+   "rel_size": 0.122402921875,
+   "click_iou": 0.4172302958993495,
+   "sloppy_box_iou": 0.9028672702953994,
+   "sam_box_iou": 0.9233507795569798
+  },
+  {
+   "image": "4 (260).jpg",
+   "class": "zebra",
+   "rel_size": 0.7440326781250001,
+   "click_iou": 0.9635422927325913,
+   "sloppy_box_iou": 0.7539348738032758,
+   "sam_box_iou": 0.849991441845027
+  },
+  {
+   "image": "4 (266).jpg",
+   "class": "zebra",
+   "rel_size": 0.09348627575999999,
+   "click_iou": 0.7991011218195723,
+   "sloppy_box_iou": 0.6456808470236749,
+   "sam_box_iou": 0.8444468105729616
+  },
+  {
+   "image": "4 (266).jpg",
+   "class": "zebra",
+   "rel_size": 0.08648415,
+   "click_iou": 0.9531797379220194,
+   "sloppy_box_iou": 0.6764794208058075,
+   "sam_box_iou": 0.8390072313898937
+  },
+  {
+   "image": "4 (266).jpg",
+   "class": "zebra",
+   "rel_size": 0.06689608494499999,
+   "click_iou": 0.6628648855891678,
+   "sloppy_box_iou": 0.6748204536632149,
+   "sam_box_iou": 0.6528891968805756
+  },
+  {
+   "image": "4 (270).jpg",
+   "class": "zebra",
+   "rel_size": 0.119056339696,
+   "click_iou": 0.9284521630108776,
+   "sloppy_box_iou": 0.8113414441681676,
+   "sam_box_iou": 0.9284521630108776
+  },
+  {
+   "image": "4 (270).jpg",
+   "class": "zebra",
+   "rel_size": 0.23516695333600005,
+   "click_iou": 0.6718953909795254,
+   "sloppy_box_iou": 0.8021672673837374,
+   "sam_box_iou": 0.9325135040003036
+  },
+  {
+   "image": "4 (272).jpg",
+   "class": "zebra",
+   "rel_size": 0.31327068089099996,
+   "click_iou": 0.8917251705675879,
+   "sloppy_box_iou": 0.7167448601695138,
+   "sam_box_iou": 0.8742403633015567
+  },
+  {
+   "image": "4 (274).jpg",
+   "class": "zebra",
+   "rel_size": 0.6549831875,
+   "click_iou": 0.966764101764867,
+   "sloppy_box_iou": 0.8171314116922717,
+   "sam_box_iou": 0.9362770510502897
+  },
+  {
+   "image": "4 (274).jpg",
+   "class": "zebra",
+   "rel_size": 0.0194594625,
+   "click_iou": 0.45024407604665734,
+   "sloppy_box_iou": 0.8081291870817388,
+   "sam_box_iou": 0.7510572171058726
+  },
+  {
+   "image": "4 (275).jpg",
+   "class": "zebra",
+   "rel_size": 0.73258010625,
+   "click_iou": 0.7951520714661545,
+   "sloppy_box_iou": 0.7929774151446574,
+   "sam_box_iou": 0.8450588945350006
+  },
+  {
+   "image": "4 (288).jpg",
+   "class": "zebra",
+   "rel_size": 0.5189564521960001,
+   "click_iou": 0.8619358108379022,
+   "sloppy_box_iou": 0.7221639113351872,
+   "sam_box_iou": 0.8484624326098905
+  },
+  {
+   "image": "4 (288).jpg",
+   "class": "zebra",
+   "rel_size": 0.163944138978,
+   "click_iou": 0.8936648992124409,
+   "sloppy_box_iou": 0.796037882010879,
+   "sam_box_iou": 0.83520971008994
+  },
+  {
+   "image": "4 (29).jpg",
+   "class": "zebra",
+   "rel_size": 0.17040530624999997,
+   "click_iou": 0.8555017977347023,
+   "sloppy_box_iou": 0.619583115872498,
+   "sam_box_iou": 0.7051810684169768
+  },
+  {
+   "image": "4 (294).jpg",
+   "class": "zebra",
+   "rel_size": 0.025157206967999998,
+   "click_iou": 0.7719920660386352,
+   "sloppy_box_iou": 0.7390647376947368,
+   "sam_box_iou": 0.8677703817847481
+  },
+  {
+   "image": "4 (294).jpg",
+   "class": "zebra",
+   "rel_size": 0.016469659206,
+   "click_iou": 0.7301304689789342,
+   "sloppy_box_iou": 0.7970855605591992,
+   "sam_box_iou": 0.7787046373933332
+  },
+  {
+   "image": "4 (294).jpg",
+   "class": "zebra",
+   "rel_size": 0.03183584336999999,
+   "click_iou": 0.7490818212615913,
+   "sloppy_box_iou": 0.751237361544268,
+   "sam_box_iou": 0.8607191388615482
+  },
+  {
+   "image": "4 (294).jpg",
+   "class": "zebra",
+   "rel_size": 0.036913940055,
+   "click_iou": 0.5560994140475674,
+   "sloppy_box_iou": 0.7501393530084125,
+   "sam_box_iou": 0.7827845365377801
+  },
+  {
+   "image": "4 (294).jpg",
+   "class": "zebra",
+   "rel_size": 0.020352745566,
+   "click_iou": 0.6703989672095773,
+   "sloppy_box_iou": 0.8386581871143239,
+   "sam_box_iou": 0.8670185294751275
+  },
+  {
+   "image": "4 (294).jpg",
+   "class": "zebra",
+   "rel_size": 0.009592415604000001,
+   "click_iou": 0.31926264732763965,
+   "sloppy_box_iou": 0.7723165350520099,
+   "sam_box_iou": 0.6500361247970241
+  },
+  {
+   "image": "4 (295).jpg",
+   "class": "zebra",
+   "rel_size": 0.549197453864,
+   "click_iou": 0.9522740795877421,
+   "sloppy_box_iou": 0.6631621368025457,
+   "sam_box_iou": 0.7067985078761265
+  },
+  {
+   "image": "4 (305).jpg",
+   "class": "zebra",
+   "rel_size": 0.518270897424,
+   "click_iou": 0.9019321439570361,
+   "sloppy_box_iou": 0.6910896262707195,
+   "sam_box_iou": 0.7539864435983186
+  },
+  {
+   "image": "4 (307).jpg",
+   "class": "zebra",
+   "rel_size": 0.14394423750000002,
+   "click_iou": 0.8926266118373514,
+   "sloppy_box_iou": 0.6003764710941326,
+   "sam_box_iou": 0.7842204960953686
+  },
+  {
+   "image": "4 (315).jpg",
+   "class": "zebra",
+   "rel_size": 0.396562034544,
+   "click_iou": 0.5908850381743874,
+   "sloppy_box_iou": 0.8586346551970053,
+   "sam_box_iou": 0.9733783239418073
+  },
+  {
+   "image": "4 (315).jpg",
+   "class": "zebra",
+   "rel_size": 0.41030827299399997,
+   "click_iou": 0.5770687480346386,
+   "sloppy_box_iou": 0.807760910334656,
+   "sam_box_iou": 0.9006660742020101
+  },
+  {
+   "image": "4 (329).jpg",
+   "class": "zebra",
+   "rel_size": 0.129252789738,
+   "click_iou": 0.6363102352652369,
+   "sloppy_box_iou": 0.7810614488722428,
+   "sam_box_iou": 0.9255421603857992
+  },
+  {
+   "image": "4 (329).jpg",
+   "class": "zebra",
+   "rel_size": 0.14460298124999998,
+   "click_iou": 0.6536029799394265,
+   "sloppy_box_iou": 0.6981047791757504,
+   "sam_box_iou": 0.8781536969738307
+  },
+  {
+   "image": "4 (336).jpg",
+   "class": "zebra",
+   "rel_size": 0.11217065625000001,
+   "click_iou": 0.10544953689871872,
+   "sloppy_box_iou": 0.7356216244055214,
+   "sam_box_iou": 0.8791103892047357
+  },
+  {
+   "image": "4 (336).jpg",
+   "class": "zebra",
+   "rel_size": 0.045523620228,
+   "click_iou": 0.3449899735691858,
+   "sloppy_box_iou": 0.8058717792683466,
+   "sam_box_iou": 0.7914583438864308
+  },
+  {
+   "image": "4 (34).jpg",
+   "class": "zebra",
+   "rel_size": 0.032121031971000004,
+   "click_iou": 0.3695911898062295,
+   "sloppy_box_iou": 0.8231645685118278,
+   "sam_box_iou": 0.9328016715351041
+  },
+  {
+   "image": "4 (34).jpg",
+   "class": "zebra",
+   "rel_size": 0.008343078124999998,
+   "click_iou": 0.3217239047427249,
+   "sloppy_box_iou": 0.7446684510495272,
+   "sam_box_iou": 0.787658523395268
+  },
+  {
+   "image": "4 (34).jpg",
+   "class": "zebra",
+   "rel_size": 0.029877801888,
+   "click_iou": 0.6697965895521055,
+   "sloppy_box_iou": 0.7572557635352062,
+   "sam_box_iou": 0.8083276659608802
+  },
+  {
+   "image": "4 (34).jpg",
+   "class": "zebra",
+   "rel_size": 0.0165984,
+   "click_iou": 0.4160337278855483,
+   "sloppy_box_iou": 0.6712973985220604,
+   "sam_box_iou": 0.8790213083713457
+  },
+  {
+   "image": "4 (34).jpg",
+   "class": "zebra",
+   "rel_size": 0.027521388608999994,
+   "click_iou": 0.34034958272547383,
+   "sloppy_box_iou": 0.7299062029176411,
+   "sam_box_iou": 0.798799301487764
+  },
+  {
+   "image": "4 (34).jpg",
+   "class": "zebra",
+   "rel_size": 0.0082809012,
+   "click_iou": 0.3674024649148044,
+   "sloppy_box_iou": 0.6293912933649638,
+   "sam_box_iou": 0.6044166836345609
+  },
+  {
+   "image": "4 (357).jpg",
+   "class": "zebra",
+   "rel_size": 0.164062908784,
+   "click_iou": 0.9537280273014892,
+   "sloppy_box_iou": 0.7466813190490836,
+   "sam_box_iou": 0.9537280273014892
+  },
+  {
+   "image": "4 (357).jpg",
+   "class": "zebra",
+   "rel_size": 0.124139602956,
+   "click_iou": 0.9237496359974925,
+   "sloppy_box_iou": 0.7295781383534836,
+   "sam_box_iou": 0.9073798711724803
+  },
+  {
+   "image": "4 (357).jpg",
+   "class": "zebra",
+   "rel_size": 0.19591400513100002,
+   "click_iou": 0.8728777664042043,
+   "sloppy_box_iou": 0.8016079957141442,
+   "sam_box_iou": 0.9358014278594481
+  },
+  {
+   "image": "4 (366).jpg",
+   "class": "zebra",
+   "rel_size": 0.360055354392,
+   "click_iou": 0.8070127906433593,
+   "sloppy_box_iou": 0.7517210160602924,
+   "sam_box_iou": 0.8673151993776324
+  },
+  {
+   "image": "4 (366).jpg",
+   "class": "zebra",
+   "rel_size": 0.182536076478,
+   "click_iou": 0.3868414881265993,
+   "sloppy_box_iou": 0.7255649231823146,
+   "sam_box_iou": 0.6897526552305648
+  },
+  {
+   "image": "4 (369).jpg",
+   "class": "zebra",
+   "rel_size": 0.46660276511800003,
+   "click_iou": 0.9505258570480799,
+   "sloppy_box_iou": 0.8120107446393353,
+   "sam_box_iou": 0.950419323595151
+  },
+  {
+   "image": "4 (372).jpg",
+   "class": "zebra",
+   "rel_size": 0.018813314738000003,
+   "click_iou": 0.7874327215237708,
+   "sloppy_box_iou": 0.7264106879683973,
+   "sam_box_iou": 0.8622919862254929
+  },
+  {
+   "image": "4 (372).jpg",
+   "class": "zebra",
+   "rel_size": 0.012869524092,
+   "click_iou": 0.4716529259743054,
+   "sloppy_box_iou": 0.7126999337700812,
+   "sam_box_iou": 0.7803702414760532
+  },
+  {
+   "image": "4 (372).jpg",
+   "class": "zebra",
+   "rel_size": 0.018980128146000003,
+   "click_iou": 0.7661108953403745,
+   "sloppy_box_iou": 0.6321645210981054,
+   "sam_box_iou": 0.7786700903459544
+  },
+  {
+   "image": "4 (374).jpg",
+   "class": "zebra",
+   "rel_size": 0.2544933375,
+   "click_iou": 0.8818430755729073,
+   "sloppy_box_iou": 0.710101788731693,
+   "sam_box_iou": 0.7241550473331714
+  },
+  {
+   "image": "4 (44).jpg",
+   "class": "zebra",
+   "rel_size": 0.08055015260399999,
+   "click_iou": 0.9546308534944155,
+   "sloppy_box_iou": 0.7273876501404332,
+   "sam_box_iou": 0.9585756112167604
+  },
+  {
+   "image": "4 (44).jpg",
+   "class": "zebra",
+   "rel_size": 0.038596868229,
+   "click_iou": 0.9741027880296863,
+   "sloppy_box_iou": 0.7928171296330242,
+   "sam_box_iou": 0.9327773914224073
+  },
+  {
+   "image": "4 (44).jpg",
+   "class": "zebra",
+   "rel_size": 0.1126303125,
+   "click_iou": 0.9146804204084032,
+   "sloppy_box_iou": 0.6729067471867586,
+   "sam_box_iou": 0.8153171650245873
+  },
+  {
+   "image": "4 (44).jpg",
+   "class": "zebra",
+   "rel_size": 0.034374965625000004,
+   "click_iou": 0.8824087091214156,
+   "sloppy_box_iou": 0.7103827618489919,
+   "sam_box_iou": 0.8824087091214156
+  },
+  {
+   "image": "4 (53).jpg",
+   "class": "zebra",
+   "rel_size": 0.8325098096640002,
+   "click_iou": 0.9872045042053812,
+   "sloppy_box_iou": 0.6740347226284242,
+   "sam_box_iou": 0.5730479323729302
+  },
+  {
+   "image": "4 (68).jpg",
+   "class": "zebra",
+   "rel_size": 0.5371809869789999,
+   "click_iou": 0.8986195823523029,
+   "sloppy_box_iou": 0.7356292684163789,
+   "sam_box_iou": 0.8334525134030901
+  },
+  {
+   "image": "4 (68).jpg",
+   "class": "zebra",
+   "rel_size": 0.2429168875,
+   "click_iou": 0.6822359511874346,
+   "sloppy_box_iou": 0.7385518599564552,
+   "sam_box_iou": 0.8957832140621599
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.0305483,
+   "click_iou": 0.8903038252393328,
+   "sloppy_box_iou": 0.8318554113401738,
+   "sam_box_iou": 0.8823546918561993
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.034122121874999994,
+   "click_iou": 0.15356962051491654,
+   "sloppy_box_iou": 0.7184005185759029,
+   "sam_box_iou": 0.6445167440671485
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.061704354002000014,
+   "click_iou": 0.233720234461944,
+   "sloppy_box_iou": 0.7228940016006618,
+   "sam_box_iou": 0.9365477060047422
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.045385821312,
+   "click_iou": 0.15103139451530598,
+   "sloppy_box_iou": 0.6620844022526672,
+   "sam_box_iou": 0.8440510871771232
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.076391194374,
+   "click_iou": 0.25647887306808675,
+   "sloppy_box_iou": 0.7094977871991763,
+   "sam_box_iou": 0.8440772432814136
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.07741088893199999,
+   "click_iou": 0.27535454564600487,
+   "sloppy_box_iou": 0.81325567145405,
+   "sam_box_iou": 0.9359704957998969
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.067163263104,
+   "click_iou": 0.343194893726339,
+   "sloppy_box_iou": 0.7551156658739624,
+   "sam_box_iou": 0.7808505646033078
+  },
+  {
+   "image": "4 (75).jpg",
+   "class": "zebra",
+   "rel_size": 0.088577025,
+   "click_iou": 0.7165889964264609,
+   "sloppy_box_iou": 0.6842021836839309,
+   "sam_box_iou": 0.9002715235876494
+  },
+  {
+   "image": "4 (79).jpg",
+   "class": "zebra",
+   "rel_size": 0.13136025,
+   "click_iou": 0.705865930888125,
+   "sloppy_box_iou": 0.82982006815805,
+   "sam_box_iou": 0.6800692599936097
+  },
+  {
+   "image": "4 (79).jpg",
+   "class": "zebra",
+   "rel_size": 0.102652518384,
+   "click_iou": 0.6055991838516582,
+   "sloppy_box_iou": 0.7106903961075134,
+   "sam_box_iou": 0.9301806528099288
+  },
+  {
+   "image": "4 (81).jpg",
+   "class": "zebra",
+   "rel_size": 0.29058109375,
+   "click_iou": 0.6292403746876983,
+   "sloppy_box_iou": 0.8505506830701263,
+   "sam_box_iou": 0.9588424757145879
+  },
+  {
+   "image": "4 (90).jpg",
+   "class": "zebra",
+   "rel_size": 0.558229409375,
+   "click_iou": 0.7834988063768081,
+   "sloppy_box_iou": 0.781022390466869,
+   "sam_box_iou": 0.8698487117782099
+  },
+  {
+   "image": "4 (90).jpg",
+   "class": "zebra",
+   "rel_size": 0.103196478125,
+   "click_iou": 0.9004110842549619,
+   "sloppy_box_iou": 0.7425093199755279,
+   "sam_box_iou": 0.8396957668300595
+  }
+ ]
+}
