@@ -1,0 +1,6 @@
+data
+runs
+.git
+**/__pycache__
+eval/results/failures_*
+*.zip
