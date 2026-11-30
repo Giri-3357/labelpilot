@@ -1,0 +1,207 @@
+{
+ "dataset": "/home/claude/data/construction-safety/data.yaml",
+ "split": "test",
+ "n_images": 200,
+ "n_objects": 1424,
+ "classes": [
+  "person",
+  "helmet",
+  "no_helmet",
+  "vest",
+  "no_vest"
+ ],
+ "models": {
+  "yolo11m": {
+   "mAP50_95": 0.16616930362813756,
+   "mAP50": 0.19351690008984312,
+   "per_class_AP50": {
+    "person": 0.9675845004492157,
+    "helmet": 0.0,
+    "no_helmet": 0.0,
+    "vest": 0.0,
+    "no_vest": 0.0
+   },
+   "operating_point": {
+    "conf": 0.4,
+    "tp": 431,
+    "fp": 7,
+    "fn": 993,
+    "wrong_class": 4,
+    "precision": 0.9840182648401826,
+    "recall": 0.3026685393258427,
+    "f1": 0.46294307196562834,
+    "mean_iou_tp": 0.9222555372051291,
+    "iou_ge_0.75": 0.962877030162413
+   },
+   "sec_per_image": 0.42785357673502405,
+   "classes_known_to_model": [
+    "person"
+   ],
+   "mAP50_known_classes": 0.9675845004492157,
+   "failure_examples": [
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-560a65e44fe956bc3c118c607d5f8c05.jpg",
+     "missed": 33,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 37,
+     "file": "results/safety/failures_yolo11m/fail_017_source-560a65e44fe956bc3c118c607d5f8c05.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/ultralytics-ppe-nov2026-024.jpg",
+     "missed": 25,
+     "fp": 0,
+     "wrong_class": 1,
+     "n_gt": 36,
+     "file": "results/safety/failures_yolo11m/fail_062_ultralytics-ppe-nov2026-024.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg",
+     "missed": 25,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 30,
+     "file": "results/safety/failures_yolo11m/fail_015_source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/ultralytics-ppe-nov2026-022.jpg",
+     "missed": 22,
+     "fp": 0,
+     "wrong_class": 1,
+     "n_gt": 31,
+     "file": "results/safety/failures_yolo11m/fail_060_ultralytics-ppe-nov2026-022.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-223442b1ecf2d156710f2b828bb05db2.jpg",
+     "missed": 22,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 27,
+     "file": "results/safety/failures_yolo11m/fail_004_source-223442b1ecf2d156710f2b828bb05db2.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-c2db5b6bf60550cfcd7f562460c9e273.jpg",
+     "missed": 22,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 30,
+     "file": "results/safety/failures_yolo11m/fail_050_source-c2db5b6bf60550cfcd7f562460c9e273.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-485eb05877af0e242d34e297d390c7cd.jpg",
+     "missed": 20,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 27,
+     "file": "results/safety/failures_yolo11m/fail_010_source-485eb05877af0e242d34e297d390c7cd.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-93d9c238b1d6487376f089319bed5fc8.jpg",
+     "missed": 18,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 24,
+     "file": "results/safety/failures_yolo11m/fail_037_source-93d9c238b1d6487376f089319bed5fc8.jpg"
+    }
+   ]
+  },
+  "safety_yolo11s": {
+   "mAP50_95": 0.5832222433274782,
+   "mAP50": 0.7809502206300774,
+   "per_class_AP50": {
+    "person": 0.9355224768592971,
+    "helmet": 0.8087804344702602,
+    "no_helmet": 0.5863612461125232,
+    "vest": 0.9026693836063435,
+    "no_vest": 0.6714175621019627
+   },
+   "operating_point": {
+    "conf": 0.4,
+    "tp": 1109,
+    "fp": 69,
+    "fn": 315,
+    "wrong_class": 20,
+    "precision": 0.9414261460101867,
+    "recall": 0.7787921348314607,
+    "f1": 0.8524212144504228,
+    "mean_iou_tp": 0.884437613019459,
+    "iou_ge_0.75": 0.8990081154192967
+   },
+   "sec_per_image": 0.0965182177800034,
+   "classes_known_to_model": [
+    "helmet",
+    "no_helmet",
+    "no_vest",
+    "person",
+    "vest"
+   ],
+   "mAP50_known_classes": 0.7809502206300774,
+   "failure_examples": [
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-560a65e44fe956bc3c118c607d5f8c05.jpg",
+     "missed": 30,
+     "fp": 4,
+     "wrong_class": 0,
+     "n_gt": 37,
+     "file": "results/safety/failures_safety_yolo11s/fail_017_source-560a65e44fe956bc3c118c607d5f8c05.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg",
+     "missed": 20,
+     "fp": 1,
+     "wrong_class": 1,
+     "n_gt": 30,
+     "file": "results/safety/failures_safety_yolo11s/fail_015_source-53cbca61c77e1f22da4e9c5a1e6acdb7.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-223442b1ecf2d156710f2b828bb05db2.jpg",
+     "missed": 17,
+     "fp": 1,
+     "wrong_class": 0,
+     "n_gt": 27,
+     "file": "results/safety/failures_safety_yolo11s/fail_004_source-223442b1ecf2d156710f2b828bb05db2.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/ultralytics-ppe-nov2026-024.jpg",
+     "missed": 14,
+     "fp": 3,
+     "wrong_class": 0,
+     "n_gt": 36,
+     "file": "results/safety/failures_safety_yolo11s/fail_062_ultralytics-ppe-nov2026-024.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-c2db5b6bf60550cfcd7f562460c9e273.jpg",
+     "missed": 15,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 30,
+     "file": "results/safety/failures_safety_yolo11s/fail_050_source-c2db5b6bf60550cfcd7f562460c9e273.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-6af78fcdef2424c52bcfefc5f4cf220d.jpg",
+     "missed": 12,
+     "fp": 2,
+     "wrong_class": 0,
+     "n_gt": 18,
+     "file": "results/safety/failures_safety_yolo11s/fail_024_source-6af78fcdef2424c52bcfefc5f4cf220d.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-485eb05877af0e242d34e297d390c7cd.jpg",
+     "missed": 10,
+     "fp": 0,
+     "wrong_class": 2,
+     "n_gt": 27,
+     "file": "results/safety/failures_safety_yolo11s/fail_010_source-485eb05877af0e242d34e297d390c7cd.jpg"
+    },
+    {
+     "path": "/home/claude/data/construction-safety/images/test/source-63861e8188160ca09d7e331600db6cad.jpg",
+     "missed": 12,
+     "fp": 0,
+     "wrong_class": 0,
+     "n_gt": 15,
+     "file": "results/safety/failures_safety_yolo11s/fail_023_source-63861e8188160ca09d7e331600db6cad.jpg"
+    }
+   ]
+  }
+ }
+}

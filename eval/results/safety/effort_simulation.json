@@ -1,0 +1,87 @@
+{
+ "constants": {
+  "DRAW_FAST": 7.0,
+  "DRAW_TRADITIONAL": 34.5,
+  "VERIFY": 1.6,
+  "ADJUST": 4.0,
+  "RELABEL": 1.5,
+  "DELETE": 1.6,
+  "SAM_CLICK": 2.6
+ },
+ "p_sam_click_success": 0.6373333333333333,
+ "conf": 0.4,
+ "models": {
+  "yolo11m": {
+   "fast_manual_7s": {
+    "manual_t": 9968.0,
+    "assisted_t": 6008.941333333298,
+    "manual_a": 4272,
+    "assisted_a": 2957.3546666666584,
+    "accepted": 380,
+    "adjusted": 51,
+    "relabeled": 4,
+    "deleted": 3,
+    "drawn": 358.67733333332666,
+    "sam": 630.3226666666753,
+    "n_gt": 1424,
+    "time_saving_pct": 39.71768325307686,
+    "action_saving_pct": 30.77353308364563,
+    "sec_per_object_manual": 7.0,
+    "sec_per_object_assisted": 4.219762172284619
+   },
+   "traditional_34.5s": {
+    "manual_t": 49128.0,
+    "assisted_t": 15872.56800000002,
+    "manual_a": 4272,
+    "assisted_a": 2957.3546666666584,
+    "accepted": 380,
+    "adjusted": 51,
+    "relabeled": 4,
+    "deleted": 3,
+    "drawn": 358.67733333332666,
+    "sam": 630.3226666666753,
+    "n_gt": 1424,
+    "time_saving_pct": 67.69140205178306,
+    "action_saving_pct": 30.77353308364563,
+    "sec_per_object_manual": 34.5,
+    "sec_per_object_assisted": 11.146466292134845
+   }
+  },
+  "safety_yolo11s": {
+   "fast_manual_7s": {
+    "manual_t": 9968.0,
+    "assisted_t": 4674.706666666684,
+    "manual_a": 4272,
+    "assisted_a": 1383.9733333333324,
+    "accepted": 811,
+    "adjusted": 298,
+    "relabeled": 20,
+    "deleted": 49,
+    "drawn": 106.98666666666716,
+    "sam": 188.01333333333406,
+    "n_gt": 1424,
+    "time_saving_pct": 53.102862493311754,
+    "action_saving_pct": 67.60362047440701,
+    "sec_per_object_manual": 7.0,
+    "sec_per_object_assisted": 3.282799625468177
+   },
+   "traditional_34.5s": {
+    "manual_t": 49128.0,
+    "assisted_t": 7616.840000000031,
+    "manual_a": 4272,
+    "assisted_a": 1383.9733333333324,
+    "accepted": 811,
+    "adjusted": 298,
+    "relabeled": 20,
+    "deleted": 49,
+    "drawn": 106.98666666666716,
+    "sam": 188.01333333333406,
+    "n_gt": 1424,
+    "time_saving_pct": 84.49592900179117,
+    "action_saving_pct": 67.60362047440701,
+    "sec_per_object_manual": 34.5,
+    "sec_per_object_assisted": 5.348904494382044
+   }
+  }
+ }
+}
